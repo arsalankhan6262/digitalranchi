@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | DIGITALRANCHI – Digital Marketing & Growth Agency</title>
+  <meta name="description" content="Explore DIGITALRANCHI services: SEO, GEO, AEO, Google Ads, Meta Ads, Social Media Marketing, Website Development, Content Marketing, Performance Marketing, Branding and Digital Marketing Training.">
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fafbfc;
+      color: #1e2a3a;
+      line-height: 1.5;
+    }
+
+    h1, h2, h3, h4 { font-family: 'Poppins', sans-serif; font-weight: 600; letter-spacing: -0.02em; }
+
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+
+    /* ---------- HEADER ---------- */
+    .site-header {
+      background: #ffffff;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+      padding: 16px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-size: 1.6rem; font-weight: 700; color: #0b2b4c; letter-spacing: -0.03em; }
+    .logo span { color: #2563eb; }
+    .nav-links { display: flex; gap: 32px; }
+    .nav-links a {
+      text-decoration: none; color: #1e2a3a; font-weight: 500;
+      font-size: 0.95rem; transition: color 0.2s;
+    }
+    .nav-links a:hover, .nav-links a.active { color: #2563eb; }
+    .btn-outline {
+      border: 1.5px solid #2563eb; background: transparent;
+      padding: 10px 22px; border-radius: 40px; font-weight: 600;
+      font-size: 0.9rem; color: #2563eb; transition: 0.2s; text-decoration: none;
+    }
+    .btn-outline:hover { background: #2563eb; color: #fff; }
+    .btn-primary {
+      background: #2563eb; color: #fff; padding: 14px 36px;
+      border-radius: 40px; font-weight: 600; text-decoration: none;
+      display: inline-block; border: none; transition: 0.2s;
+      font-size: 0.95rem;
+    }
+    .btn-primary:hover { background: #1e4fc7; }
+
+    /* ---------- HERO ---------- */
+    .services-hero {
+      background: linear-gradient(135deg, #f0f6ff 0%, #ffffff 100%);
+      padding: 80px 0 70px;
+      border-bottom: 1px solid #eef2f6;
+    }
+    .hero-grid { display: flex; align-items: center; gap: 48px; flex-wrap: wrap; }
+    .hero-content { flex: 1 1 420px; }
+    .hero-content .eyebrow {
+      font-size: 0.85rem; font-weight: 600; text-transform: uppercase;
+      letter-spacing: 1px; color: #2563eb; margin-bottom: 16px;
+    }
+    .hero-content h1 {
+      font-size: 2.8rem; line-height: 1.2; margin-bottom: 24px; color: #0b2b4c;
+    }
+    .hero-content h1 span { color: #2563eb; }
+    .hero-content p {
+      font-size: 1.1rem; color: #3f4b5b; max-width: 540px; margin-bottom: 28px;
+    }
+    .hero-image { flex: 1 1 300px; text-align: center; }
+    .hero-image img {
+      max-width: 100%; height: auto; border-radius: 24px;
+      box-shadow: 0 25px 40px -15px rgba(0,0,0,0.15);
+    }
+
+    /* ---------- SECTION HEADER ---------- */
+    .section-header { text-align: center; max-width: 800px; margin: 0 auto 50px; }
+    .section-header .tag {
+      color: #2563eb; font-weight: 600; font-size: 0.85rem;
+      text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px;
+    }
+    .section-header h2 { font-size: 2.2rem; color: #0b2b4c; margin-bottom: 16px; }
+    .section-header p { color: #4a5a6a; font-size: 1.05rem; }
+
+    /* ---------- SERVICES GRID ---------- */
+    .services-section { padding: 70px 0 40px; }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 28px;
+    }
+
+    .service-card {
+      background: #ffffff;
+      border: 1px solid #eef2f6;
+      border-radius: 24px;
+      padding: 32px 26px;
+      box-shadow: 0 10px 28px -12px rgba(0,0,0,0.05);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 4px;
+      background: linear-gradient(90deg, #2563eb, #60a5fa);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 22px 40px -18px rgba(37, 99, 235, 0.22);
+      border-color: #d6e4ff;
+    }
+    .service-card:hover::after { transform: scaleX(1); }
+
+    .service-icon {
+      width: 58px; height: 58px;
+      border-radius: 16px;
+      background: #eef4ff;
+      color: #2563eb;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+    }
+
+    .service-card h3 {
+      font-size: 1.22rem;
+      color: #0b2b4c;
+      margin-bottom: 12px;
+      line-height: 1.35;
+    }
+
+    .service-card p {
+      color: #4f5f6f;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin-bottom: 22px;
+      flex-grow: 1;
+    }
+
+    .learn-more {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: #2563eb;
+      text-decoration: none;
+      margin-top: auto;
+      transition: gap 0.2s ease;
+    }
+    .learn-more i { font-size: 0.8rem; transition: transform 0.2s ease; }
+    .learn-more:hover { gap: 12px; }
+    .learn-more:hover i { transform: translateX(2px); }
+
+    /* ---------- FEATURED BAND ---------- */
+    .featured-band {
+      background: #0b2b4c;
+      border-radius: 40px;
+      padding: 60px 40px;
+      color: #fff;
+      text-align: center;
+      margin: 40px 0 70px;
+    }
+    .featured-band h2 {
+      color: #fff; font-size: 2rem; margin-bottom: 16px;
+    }
+    .featured-band p {
+      color: #cbd5e1; max-width: 640px; margin: 0 auto 30px; font-size: 1.02rem;
+    }
+    .featured-band .btn-primary { background: #fff; color: #0b2b4c; }
+    .featured-band .btn-primary:hover { background: #e6efff; }
+
+    /* ---------- CTA ---------- */
+    .cta-banner {
+      background: #f1f6fd;
+      border-radius: 36px;
+      padding: 55px 40px;
+      text-align: center;
+      margin: 20px 0 70px;
+      border: 1px solid #e3edfb;
+    }
+    .cta-banner h2 { font-size: 2rem; color: #0b2b4c; margin-bottom: 14px; }
+    .cta-banner p { color: #4f5f6f; max-width: 620px; margin: 0 auto 28px; }
+
+    /* ---------- FOOTER ---------- */
+    .site-footer {
+      background: #ffffff;
+      border-top: 1px solid #eef2f6;
+      padding: 40px 0;
+      text-align: center;
+      color: #5b6b7b;
+      font-size: 0.9rem;
+    }
+
+    /* ---------- RESPONSIVE ---------- */
+    @media (max-width: 992px) {
+      .hero-content h1 { font-size: 2.4rem; }
+    }
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .hero-content h1 { font-size: 2.1rem; }
+      .section-header h2 { font-size: 1.8rem; }
+      .services-hero { padding: 55px 0 50px; }
+      .featured-band { padding: 44px 24px; border-radius: 28px; }
+      .featured-band h2, .cta-banner h2 { font-size: 1.7rem; }
+      .cta-banner { padding: 40px 24px; border-radius: 28px; }
+      .services-grid { gap: 20px; }
+      .service-card { padding: 26px 22px; }
+    }
+    @media (max-width: 480px) {
+      .hero-content h1 { font-size: 1.85rem; }
+      .btn-outline { padding: 8px 16px; font-size: 0.82rem; }
+      .service-icon { width: 50px; height: 50px; font-size: 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">DIGITAL<span>RANCHI</span></div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn-outline">Get Started</a>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="services-hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="eyebrow">Our Services</div>
+        <h1>Digital Marketing Services That Drive <span>Real Growth</span></h1>
+        <p>A complete set of digital marketing and technology services designed to build visibility, generate qualified enquiries and support long-term business growth.</p>
+        <a href="#services-list" class="btn-primary">Explore All Services</a>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Digital marketing analytics dashboard">
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES GRID ========== -->
+  <section class="services-section" id="services-list">
+    <div class="container">
+      <div class="section-header">
+        <div class="tag">What We Offer</div>
+        <h2>Everything You Need to Grow Online</h2>
+        <p>Eleven focused services that work together to build visibility, attract the right audience and convert interest into real business results.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- 1. SEO -->
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-search"></i></div>
+          <h3>Search Engine Optimization (SEO)</h3>
+          <p>Improve search visibility, organic traffic and website rankings through technical SEO, on-page SEO and off-page SEO.</p>
+          <a href="#contact" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- 2. GEO -->
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-robot"></i></div>
+          <h3>Generative Engine Optimization (GEO)</h3>
+          <p>Improve content visibility and discoverability across AI-powered search and generative answer platforms.</p>
+          <a href="#contact" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- 3. AEO -->
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-microphone-alt"></i></div>
+          <h3>Answer Engine Optimization (AEO)</h3>
+          <p>Optimize content to provide clear answers and improve eligibility for featured answers, voice search and answer engines.</p>
+          <a href="#contact" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- 4. Google Ads -->
+        <div class="service-card">
+          <div class="service-icon"><i class="fab fa-google"></i></div>
+          <h3>Google Ads</h3>
+          <p>Create targeted advertising campaigns to reach potential customers and generate qualified leads.</p>
+          <a href="#contact" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- 5. Meta Ads -->
+        <div class="service-card">
+          <div class="service-icon"><i class="fab fa-facebook-f"></i></div>
+          <h3>Meta Ads</h3>
+          <p>Build strategic Facebook and Instagram advertising campaigns to increase brand awareness, enquiries and conversions.</p>
+          <a href="#contact" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- 6. Social Media Marketing -->
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-hashtag"></i></div>
+          <h3>Social Media Marketing</h3>
+          <p>Build a strong social media presence through content strategy, creative campaigns and audience engagement.</p>
+          <a href="#contact" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- 7. Website Development -->
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+          <h3>Website Development</h3>
+          <p>Develop modern, fast, secure and responsive websites that turn visitors into customers.</p>
+          <a href="#contact" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- 8. Content Marketing -->
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-pen-nib"></i></div>
+          <h3>Content Marketing</h3>
+          <p>Create valuable and engaging content that attracts audiences and builds brand authority.</p>
+          <a href="#contact" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- 9. Performance Marketing -->
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+          <h3>Performance Marketing</h3>
+          <p>Use measurable marketing strategies to improve campaign performance and business results.</p>
+          <a href="#contact" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- 10. Branding & Online Presence -->
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-palette"></i></div>
+          <h3>Branding &amp; Online Presence</h3>
+          <p>Develop a professional brand identity and consistent digital presence across every channel.</p>
+          <a href="#contact" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- 11. Digital Marketing Training -->
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-graduation-cap"></i></div>
+          <h3>Digital Marketing Training</h3>
+          <p>Provide practical digital marketing education to help learners develop industry-relevant skills.</p>
+          <a href="#contact" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURED BAND ========== -->
+  <div class="container">
+    <div class="featured-band">
+      <h2>Not Sure Which Service Fits Your Business?</h2>
+      <p>Tell us about your goals and we'll recommend the right mix of SEO, paid advertising, content and technology — with a clear plan and honest expectations.</p>
+      <a href="#contact" class="btn-primary">Get a Free Consultation</a>
+    </div>
+  </div>
+
+  <!-- ========== CTA ========== -->
+  <div class="container">
+    <div class="cta-banner" id="contact">
+      <h2>Ready to Start Growing?</h2>
+      <p>Share a few details about your business and we'll get back to you with a clear, honest view of how digital marketing can help you grow.</p>
+      <a href="#" class="btn-primary">Contact DIGITALRANCHI</a>
+    </div>
+  </div>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 DIGITALRANCHI. All rights reserved.</p>
+      <p style="margin-top: 10px; font-size: 0.8rem;">Digital Marketing &amp; Business Growth Agency</p>
+    </div>
+  </footer>
+
+</body>
+</html>
