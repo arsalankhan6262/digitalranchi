@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About DIGITALRANCHI | Digital Marketing & Growth Agency</title>
+  <!-- Font Awesome 6 (free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts: Inter & Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fafbfc;
+      color: #1e2a3a;
+      line-height: 1.5;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* header / nav placeholder – simple clean */
+    .site-header {
+      background: #ffffff;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+      padding: 16px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: #0b2b4c;
+      letter-spacing: -0.03em;
+    }
+
+    .logo span {
+      color: #2563eb;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #1e2a3a;
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: #2563eb;
+    }
+
+    .btn-outline {
+      border: 1.5px solid #2563eb;
+      background: transparent;
+      padding: 10px 22px;
+      border-radius: 40px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: #2563eb;
+      transition: 0.2s;
+    }
+
+    .btn-outline:hover {
+      background: #2563eb;
+      color: white;
+    }
+
+    /* Hero section */
+    .about-hero {
+      background: linear-gradient(135deg, #f0f6ff 0%, #ffffff 100%);
+      padding: 70px 0 60px;
+      border-bottom: 1px solid #eef2f6;
+    }
+
+    .hero-grid {
+      display: flex;
+      align-items: center;
+      gap: 48px;
+      flex-wrap: wrap;
+    }
+
+    .hero-content {
+      flex: 1 1 400px;
+    }
+
+    .hero-content .eyebrow {
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #2563eb;
+      margin-bottom: 16px;
+    }
+
+    .hero-content h1 {
+      font-size: 2.8rem;
+      line-height: 1.2;
+      margin-bottom: 24px;
+      color: #0b2b4c;
+    }
+
+    .hero-content p {
+      font-size: 1.1rem;
+      color: #3f4b5b;
+      max-width: 540px;
+      margin-bottom: 24px;
+    }
+
+    .hero-image {
+      flex: 1 1 300px;
+      text-align: center;
+    }
+
+    .hero-image img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 24px;
+      box-shadow: 0 25px 40px -15px rgba(0,0,0,0.15);
+    }
+
+    /* About intro block */
+    .about-intro {
+      padding: 70px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 780px;
+      margin: 0 auto 50px;
+    }
+
+    .section-header .tag {
+      color: #2563eb;
+      font-weight: 600;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+    }
+
+    .section-header h2 {
+      font-size: 2.2rem;
+      color: #0b2b4c;
+      margin-bottom: 16px;
+    }
+
+    .section-header p {
+      color: #4a5a6a;
+      font-size: 1.05rem;
+    }
+
+    .two-col {
+      display: flex;
+      gap: 48px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .two-col .col {
+      flex: 1 1 300px;
+    }
+
+    .feature-list {
+      list-style: none;
+      margin-top: 24px;
+    }
+
+    .feature-list li {
+      display: flex;
+      gap: 14px;
+      margin-bottom: 16px;
+      font-weight: 500;
+    }
+
+    .feature-list i {
+      color: #2563eb;
+      font-size: 1.2rem;
+      margin-top: 3px;
+    }
+
+    .image-card img {
+      width: 100%;
+      border-radius: 24px;
+      box-shadow: 0 20px 35px -10px rgba(0,0,0,0.1);
+    }
+
+    /* Work approach (4 icons) */
+    .approach-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .approach-item {
+      background: white;
+      padding: 28px 20px;
+      border-radius: 24px;
+      text-align: center;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.02);
+      border: 1px solid #eef2f6;
+      transition: all 0.2s;
+    }
+
+    .approach-item i {
+      font-size: 2.4rem;
+      color: #2563eb;
+      margin-bottom: 18px;
+    }
+
+    .approach-item h4 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    .approach-item p {
+      color: #5b6b7b;
+      font-size: 0.9rem;
+    }
+
+    /* Why choose us (cards) */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 28px;
+      margin-top: 40px;
+    }
+
+    .why-card {
+      background: white;
+      border-radius: 24px;
+      padding: 32px 24px;
+      border: 1px solid #eef2f6;
+      box-shadow: 0 12px 30px -8px rgba(0,0,0,0.04);
+      transition: 0.2s;
+    }
+
+    .why-card i {
+      font-size: 2rem;
+      color: #2563eb;
+      margin-bottom: 22px;
+    }
+
+    .why-card h4 {
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+      color: #0b2b4c;
+    }
+
+    .why-card p {
+      color: #4f5f6f;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    /* Process steps */
+    .process-steps {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 24px;
+      margin-top: 40px;
+    }
+
+    .step {
+      flex: 1 1 150px;
+      max-width: 200px;
+      text-align: center;
+      background: white;
+      padding: 28px 12px;
+      border-radius: 40px 40px 20px 20px;
+      border: 1px solid #eef2f6;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+    }
+
+    .step .number {
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: #2563eb;
+      opacity: 0.4;
+      font-family: 'Poppins', sans-serif;
+      margin-bottom: 8px;
+    }
+
+    .step h4 {
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+    }
+
+    .step p {
+      font-size: 0.85rem;
+      color: #5f6f7f;
+    }
+
+    /* Search types (3 column cards) */
+    .search-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .search-card {
+      background: white;
+      padding: 32px 24px;
+      border-radius: 24px;
+      border: 1px solid #eef2f6;
+      box-shadow: 0 12px 30px -10px rgba(0,0,0,0.04);
+    }
+
+    .search-card i {
+      font-size: 2rem;
+      color: #2563eb;
+      margin-bottom: 20px;
+    }
+
+    .search-card h4 {
+      font-size: 1.3rem;
+      margin-bottom: 12px;
+    }
+
+    .search-card p {
+      color: #4f5f6f;
+      margin-bottom: 20px;
+      font-size: 0.95rem;
+    }
+
+    .search-card ul {
+      list-style: none;
+    }
+
+    .search-card li {
+      padding: 6px 0;
+      display: flex;
+      gap: 10px;
+      font-size: 0.9rem;
+      color: #2e3b4b;
+    }
+
+    .search-card li i {
+      font-size: 0.8rem;
+      color: #2563eb;
+      margin-top: 6px;
+    }
+
+    /* Industries chips */
+    .industry-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+      justify-content: center;
+    }
+
+    .chip {
+      background: white;
+      padding: 10px 22px;
+      border-radius: 40px;
+      border: 1px solid #dce5f0;
+      font-weight: 500;
+      font-size: 0.95rem;
+      color: #1e2a3a;
+      transition: all 0.2s;
+    }
+
+    .chip:hover {
+      background: #2563eb;
+      color: white;
+      border-color: #2563eb;
+    }
+
+    /* Results cards */
+    .results-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 24px;
+      margin-top: 40px;
+    }
+
+    .result-card {
+      background: white;
+      padding: 28px 22px;
+      border-radius: 20px;
+      border-left: 4px solid #2563eb;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.02);
+      border: 1px solid #eef2f6;
+      border-left-width: 5px;
+    }
+
+    .result-card h4 {
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+    }
+
+    .result-card p {
+      color: #4f5f6f;
+      font-size: 0.9rem;
+    }
+
+    /* Testimonial placeholder */
+    .testimonial-placeholder {
+      background: #f1f6fd;
+      border-radius: 30px;
+      padding: 60px 30px;
+      text-align: center;
+      margin: 50px 0;
+    }
+
+    .testimonial-placeholder i {
+      font-size: 3rem;
+      color: #2563eb;
+      opacity: 0.7;
+      margin-bottom: 20px;
+    }
+
+    .testimonial-placeholder p {
+      font-size: 1.2rem;
+      color: #1e2a3a;
+      font-weight: 500;
+    }
+
+    .testimonial-placeholder .small {
+      font-size: 0.9rem;
+      color: #5f6f7f;
+      margin-top: 12px;
+    }
+
+    /* FAQ (minimal) */
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .faq-item {
+      background: white;
+      padding: 22px 24px;
+      border-radius: 20px;
+      border: 1px solid #eef2f6;
+    }
+
+    .faq-item h4 {
+      font-size: 1.05rem;
+      margin-bottom: 12px;
+      color: #0b2b4c;
+    }
+
+    .faq-item p {
+      color: #4f5f6f;
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+
+    /* CTA banner */
+    .cta-banner {
+      background: #0b2b4c;
+      color: white;
+      border-radius: 40px;
+      padding: 55px 40px;
+      text-align: center;
+      margin: 70px 0;
+    }
+
+    .cta-banner h2 {
+      color: white;
+      font-size: 2rem;
+      margin-bottom: 16px;
+    }
+
+    .cta-banner p {
+      color: #cbd5e1;
+      max-width: 620px;
+      margin: 0 auto 30px;
+    }
+
+    .btn-primary {
+      background: #2563eb;
+      color: white;
+      padding: 14px 42px;
+      border-radius: 40px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-block;
+      border: none;
+      transition: 0.2s;
+    }
+
+    .btn-primary:hover {
+      background: #1e4fc7;
+    }
+
+    /* footer */
+    .site-footer {
+      background: #ffffff;
+      border-top: 1px solid #eef2f6;
+      padding: 40px 0;
+      text-align: center;
+      color: #5b6b7b;
+      font-size: 0.9rem;
+    }
+
+    /* responsiveness */
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+      .hero-content h1 {
+        font-size: 2.2rem;
+      }
+      .section-header h2 {
+        font-size: 1.8rem;
+      }
+      .two-col {
+        flex-direction: column;
+      }
+      .cta-banner {
+        padding: 40px 24px;
+      }
+    }
+
+    /* spacing utilities */
+    .mt-2 { margin-top: 16px; }
+    .mt-4 { margin-top: 40px; }
+    .mb-4 { margin-bottom: 40px; }
+    .text-center { text-align: center; }
+  </style>
+</head>
+<body>
+
+  <!-- Header / navigation (simplified but matches) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">DIGITAL<span>RANCHI</span></div>
+      <nav class="nav-links">
+        <a href="#">Home</a>
+        <a href="#" class="active">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+      </nav>
+      <a href="#" class="btn-outline">Get Started</a>
+    </div>
+  </header>
+
+  <!-- About Hero -->
+  <section class="about-hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="eyebrow">About DIGITALRANCHI</div>
+        <h1>Your Partner in Digital Business Growth.</h1>
+        <p>We combine creativity, strategy, technology and data-driven marketing to help brands reach the right audience and achieve meaningful growth.</p>
+        <a href="#" class="btn-primary">Let's Talk</a>
+      </div>
+      <div class="hero-image">
+        <!-- related image: digital marketing team / growth -->
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80" alt="Digital marketing team collaborating">
+      </div>
+    </div>
+  </section>
+
+  <!-- Core about description (straight from the website content) -->
+  <section class="about-intro">
+    <div class="container">
+      <div class="section-header">
+        <div class="tag">Who we are</div>
+        <h2>Your Partner in Digital Business Growth.</h2>
+        <p>DIGITALRANCHI is a digital marketing and technology-focused growth company dedicated to helping businesses build a powerful online presence. We combine creativity, strategy, technology and data-driven marketing to help brands reach the right audience and achieve meaningful growth.</p>
+      </div>
+
+      <div class="two-col">
+        <div class="col">
+          <ul class="feature-list">
+            <li><i class="fas fa-check-circle"></i> Strategic marketing approach built around your business goals.</li>
+            <li><i class="fas fa-check-circle"></i> Modern digital solutions using current tools and technology.</li>
+            <li><i class="fas fa-check-circle"></i> Data-driven decisions backed by analytics and testing.</li>
+            <li><i class="fas fa-check-circle"></i> Customer-focused execution with clear, honest communication.</li>
+            <li><i class="fas fa-check-circle"></i> Worldwide business growth vision, adapted to local markets.</li>
+          </ul>
+        </div>
+        <div class="col image-card">
+          <!-- related image: strategy meeting -->
+          <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=800&q=80" alt="Team discussing digital strategy">
+        </div>
+      </div>
+
+      <!-- How we work with you -->
+      <div style="margin-top: 60px;">
+        <h3 style="text-align: center; font-size: 1.8rem; margin-bottom: 30px;">How we work with you</h3>
+        <div class="approach-grid">
+          <div class="approach-item">
+            <i class="fas fa-chart-line"></i>
+            <h4>Strategy</h4>
+            <p>Built around your goals and audience</p>
+          </div>
+          <div class="approach-item">
+            <i class="fas fa-laptop-code"></i>
+            <h4>Technology</h4>
+            <p>Modern tools, clean and fast websites</p>
+          </div>
+          <div class="approach-item">
+            <i class="fas fa-database"></i>
+            <h4>Data</h4>
+            <p>Analytics and testing guide every decision</p>
+          </div>
+          <div class="approach-item">
+            <i class="fas fa-tasks"></i>
+            <h4>Execution</h4>
+            <p>Practical work, delivered with transparency</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why choose us -->
+  <section style="background: #ffffff; padding: 70px 0;">
+    <div class="container">
+      <div class="section-header">
+        <div class="tag">Why Choose Us</div>
+        <h2>Why Businesses Choose DIGITALRANCHI.</h2>
+        <p>We focus on clear thinking, honest communication and work that is measured against real business outcomes.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card"><i class="fas fa-bullseye"></i><h4>Result-Oriented Strategies</h4><p>Every campaign is built around clear business outcomes — visibility, enquiries and conversions — not vanity metrics.</p></div>
+        <div class="why-card"><i class="fas fa-microchip"></i><h4>Modern Marketing Technology</h4><p>We use current tools, automation and AI-assisted workflows to work faster and smarter for your business.</p></div>
+        <div class="why-card"><i class="fas fa-chart-pie"></i><h4>Data-Driven Decisions</h4><p>Analytics, testing and measurable performance guide what we build, change and scale.</p></div>
+        <div class="why-card"><i class="fas fa-cogs"></i><h4>Customized Business Solutions</h4><p>Strategies are shaped around your goals, market and budget — never copied from a template.</p></div>
+        <div class="why-card"><i class="fas fa-comments"></i><h4>Transparent Communication</h4><p>Clear reporting, honest timelines and full visibility into what we are doing and why.</p></div>
+        <div class="why-card"><i class="fas fa-seedling"></i><h4>Growth-Focused Approach</h4><p>We prioritise sustainable, long-term improvement over short-term tricks that do not hold up.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process section -->
+  <section style="padding: 70px 0;">
+    <div class="container">
+      <div class="section-header">
+        <div class="tag">Our Process</div>
+        <h2>A Clear Path to Digital Growth</h2>
+        <p>A simple, structured process that keeps every project focused on results and keeps you informed at every stage.</p>
+      </div>
+      <div class="process-steps">
+        <div class="step"><div class="number">01</div><h4>Discover</h4><p>Understand the business, goals and target audience.</p></div>
+        <div class="step"><div class="number">02</div><h4>Strategize</h4><p>Build a customized digital marketing strategy.</p></div>
+        <div class="step"><div class="number">03</div><h4>Execute</h4><p>Implement marketing campaigns and digital solutions.</p></div>
+        <div class="step"><div class="number">04</div><h4>Optimize</h4><p>Monitor performance and improve strategies.</p></div>
+        <div class="step"><div class="number">05</div><h4>Grow</h4><p>Focus on sustainable business growth and continuous improvement.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Search Visibility section (3 cards) -->
+  <section style="padding: 20px 0 70px;">
+    <div class="container">
+      <div class="section-header">
+        <div class="tag">Search Visibility</div>
+        <h2>Get Found Everywhere Your Customers Search.</h2>
+        <p>Search behaviour has changed. People now search in traditional engines, ask AI-powered platforms questions and receive direct answers from voice and answer engines. A modern strategy needs to be present in all three.</p>
+      </div>
+      <div class="search-grid">
+        <div class="search-card">
+          <i class="fas fa-search"></i>
+          <h4>Search Engine Optimization</h4>
+          <p>Help your website become more discoverable in traditional search engines through technical foundations, quality content and relevant authority.</p>
+          <ul>
+            <li><i class="fas fa-circle"></i> Keyword-based queries</li>
+            <li><i class="fas fa-circle"></i> Ranked links on results pages</li>
+            <li><i class="fas fa-circle"></i> Click-through to your website</li>
+          </ul>
+        </div>
+        <div class="search-card">
+          <i class="fas fa-robot"></i>
+          <h4>Generative Engine Optimization</h4>
+          <p>Structure valuable and authoritative content to improve its chances of being understood and referenced in AI-generated search experiences.</p>
+          <ul>
+            <li><i class="fas fa-circle"></i> Conversational prompts</li>
+            <li><i class="fas fa-circle"></i> Summarised, combined responses</li>
+            <li><i class="fas fa-circle"></i> Sources referenced and cited</li>
+          </ul>
+        </div>
+        <div class="search-card">
+          <i class="fas fa-microphone-alt"></i>
+          <h4>Answer Engine Optimization</h4>
+          <p>Create clear, question-focused content that helps answer engines understand and surface relevant answers for users.</p>
+          <ul>
+            <li><i class="fas fa-circle"></i> Question-focused content</li>
+            <li><i class="fas fa-circle"></i> Concise, direct answers</li>
+            <li><i class="fas fa-circle"></i> Featured and voice results</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Industries -->
+  <section style="background: #f8fafd; padding: 70px 0;">
+    <div class="container">
+      <div class="section-header">
+        <div class="tag">Industries We Help</div>
+        <h2>Digital Growth for Every Business Category</h2>
+        <p>We work with businesses of different sizes and sectors, adapting strategy and messaging to each industry's audience and buying behaviour.</p>
+      </div>
+      <div class="industry-chips">
+        <span class="chip">Real Estate</span>
+        <span class="chip">Healthcare</span>
+        <span class="chip">Education</span>
+        <span class="chip">Restaurants & Hospitality</span>
+        <span class="chip">Fashion & Beauty</span>
+        <span class="chip">E-commerce</span>
+        <span class="chip">Startups</span>
+        <span class="chip">Professional Services</span>
+        <span class="chip">Local Businesses</span>
+        <span class="chip">Other Industries</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Results & Business Growth -->
+  <section style="padding: 70px 0;">
+    <div class="container">
+      <div class="section-header">
+        <div class="tag">Results & Business Growth</div>
+        <h2>Let's Turn Your Digital Presence Into Business Opportunities.</h2>
+        <p>Good digital marketing is measured by what it does for your business. Here is what we focus on improving for our clients.</p>
+      </div>
+      <div class="results-grid">
+        <div class="result-card"><h4>Increased Online Visibility</h4><p>Appear in more of the places your customers look when they need what you offer.</p></div>
+        <div class="result-card"><h4>Better Audience Reach</h4><p>Reach the right people in the right locations with targeting based on real intent.</p></div>
+        <div class="result-card"><h4>Qualified Business Enquiries</h4><p>Focus on leads that are genuinely interested rather than simple traffic numbers.</p></div>
+        <div class="result-card"><h4>Stronger Brand Awareness</h4><p>Build a consistent, professional identity that people recognise and trust.</p></div>
+        <div class="result-card"><h4>Improved Customer Engagement</h4><p>Create content and experiences that keep your audience interested and involved.</p></div>
+        <div class="result-card"><h4>Better Marketing Performance</h4><p>Measure what works, reduce wasted spend and improve campaigns over time.</p></div>
+      </div>
+      <p style="text-align: center; margin-top: 40px; color: #5b6b7b; font-style: italic;">We publish performance figures only when they are verified and provided by the client.</p>
+    </div>
+  </section>
+
+  <!-- Testimonial placeholder (exactly like the website) -->
+  <div class="container">
+    <div class="testimonial-placeholder">
+      <i class="fas fa-quote-right"></i>
+      <p>Client testimonials coming soon</p>
+      <div class="small">DIGITALRANCHI Client Feedback</div>
+    </div>
+  </div>
+
+  <!-- FAQ short (some key questions) -->
+  <section style="padding: 20px 0 70px;">
+    <div class="container">
+      <div class="section-header">
+        <div class="tag">FAQ</div>
+        <h2>Answers to Common Questions</h2>
+        <p>Clear answers about our services, process and how digital marketing works for growing businesses.</p>
+      </div>
+      <div class="faq-grid">
+        <div class="faq-item"><h4>What is DIGITALRANCHI?</h4><p>DIGITALRANCHI is a digital marketing and technology-focused growth agency. We help businesses, startups, entrepreneurs and established brands build a strong online presence through SEO, GEO, AEO, paid advertising, social media marketing, content and website development.</p></div>
+        <div class="faq-item"><h4>How does digital marketing help my business?</h4><p>Digital marketing helps your business appear in front of people who are already searching for your products or services. It improves visibility, attracts qualified traffic, generates enquiries and builds brand trust — all of which support sustainable growth.</p></div>
+        <div class="faq-item"><h4>What is the difference between SEO, GEO, and AEO?</h4><p>SEO focuses on improving rankings and visibility in traditional search engines. GEO focuses on making content easier for AI-powered search and generative answer platforms to understand and reference. AEO focuses on clear, question-based content that answer engines can surface as direct answers.</p></div>
+        <div class="faq-item"><h4>Do you work with small businesses?</h4><p>Absolutely. We work with local businesses, small teams and new ventures, and we build strategies that fit your goals and budget rather than forcing an expensive one-size-fits-all package.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA banner -->
+  <div class="container">
+    <div class="cta-banner">
+      <h2>Ready to Grow Your Business Digitally?</h2>
+      <p>Let's build a powerful digital strategy that helps your business reach more people, attract better opportunities and grow with confidence.</p>
+      <a href="#" class="btn-primary">Get in Touch</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 DIGITALRANCHI. All rights reserved.</p>
+      <p style="margin-top: 10px; font-size: 0.8rem;">Digital Marketing & Business Growth Agency</p>
+    </div>
+  </footer>
+
+</body>
+</html>
