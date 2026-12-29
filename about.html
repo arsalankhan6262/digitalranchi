@@ -40,15 +40,12 @@
         "url": "https://digitalranchi.com",
         "logo": "https://digitalranchi.com/logo.png",
         "description": "Full-service digital marketing agency offering SEO, GEO, AEO, Google Ads, Meta Ads, social media, web development, branding, and training.",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "Worldwide"
-        },
+        "address": { "@type": "PostalAddress", "addressCountry": "Worldwide" },
         "contactPoint": {
           "@type": "ContactPoint",
           "contactType": "sales",
-          "email": "hello@digitalranchi.com",
-          "availableLanguage": ["English"]
+          "telephone": "+91-95233-61987",
+          "availableLanguage": ["English", "Hindi"]
         }
       },
       {
@@ -78,7 +75,6 @@
       --gray-light: #2a2a2a;
       --border-gold: rgba(201, 168, 76, 0.3);
       --transition: cubic-bezier(0.25, 0.46, 0.45, 0.94);
-      --shadow-gold: 0 0 40px rgba(201, 168, 76, 0.15);
     }
     html { scroll-behavior: smooth; background: var(--black); }
     body {
@@ -97,6 +93,15 @@
     ::-webkit-scrollbar { width: 6px; }
     ::-webkit-scrollbar-track { background: var(--black); }
     ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 10px; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
 
     /* ========== UTILITIES ========== */
     .container { max-width: 1280px; margin: 0 auto; padding: 0 2rem; }
@@ -133,6 +138,7 @@
       position: relative;
       overflow: hidden;
       box-shadow: 0 0 20px rgba(201, 168, 76, 0.2);
+      font-family: inherit;
     }
     .btn:hover {
       background: var(--gold-light);
@@ -146,13 +152,10 @@
       box-shadow: none;
     }
     .btn-outline:hover { background: var(--gold); color: var(--black); box-shadow: 0 0 30px rgba(201, 168, 76, 0.4); }
+    .btn:focus-visible { outline: 2px solid var(--gold-light); outline-offset: 3px; }
 
     /* ========== ANIMATIONS ========== */
-    .fade-up {
-      opacity: 0;
-      transform: translateY(40px);
-      transition: opacity 1s var(--transition), transform 1s var(--transition);
-    }
+    .fade-up { opacity: 0; transform: translateY(40px); transition: opacity 1s var(--transition), transform 1s var(--transition); }
     .fade-up.visible { opacity: 1; transform: translateY(0); }
     .fade-in { opacity: 0; transition: opacity 1.2s var(--transition); }
     .fade-in.visible { opacity: 1; }
@@ -163,10 +166,8 @@
 
     /* ========== NAVBAR ========== */
     .navbar {
-      position: fixed;
-      top: 0; left: 0; width: 100%;
-      z-index: 1000;
-      padding: 1rem 0;
+      position: fixed; top: 0; left: 0; width: 100%;
+      z-index: 1000; padding: 1rem 0;
       transition: background 0.4s var(--transition), padding 0.4s var(--transition);
     }
     .navbar.scrolled {
@@ -217,8 +218,7 @@
     }
     .page-hero::before {
       content: '';
-      position: absolute;
-      inset: 0;
+      position: absolute; inset: 0;
       background-image: linear-gradient(rgba(201,168,76,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(201,168,76,0.03) 1px, transparent 1px);
       background-size: 60px 60px;
       mask-image: radial-gradient(circle at 50% 50%, black, transparent 75%);
@@ -234,21 +234,16 @@
       z-index: 2;
     }
     .breadcrumb {
-      font-size: 0.8rem;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      color: #777;
-      margin-bottom: 1.2rem;
+      font-size: 0.8rem; letter-spacing: 1px; text-transform: uppercase;
+      color: #777; margin-bottom: 1.2rem;
     }
     .breadcrumb a { color: var(--gold); transition: opacity 0.3s; }
     .breadcrumb a:hover { opacity: 0.7; }
     .breadcrumb span { color: #555; margin: 0 0.5rem; }
     .page-hero h1 {
       font-size: clamp(2.6rem, 6vw, 4.2rem);
-      font-weight: 800;
-      line-height: 1.08;
-      letter-spacing: -0.03em;
-      margin-bottom: 1.5rem;
+      font-weight: 800; line-height: 1.08;
+      letter-spacing: -0.03em; margin-bottom: 1.5rem;
     }
     .page-hero h1 em {
       font-style: normal;
@@ -258,15 +253,12 @@
       background-clip: text;
     }
     .page-hero p {
-      font-size: 1.12rem;
-      color: #bbb;
-      max-width: 540px;
-      line-height: 1.75;
-      margin-bottom: 2.2rem;
+      font-size: 1.12rem; color: #bbb;
+      max-width: 540px; line-height: 1.75; margin-bottom: 2.2rem;
     }
     .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
 
-    /* Hero visual — 3D layered card */
+    /* Hero visual — 3D layered card stack */
     .hero-visual {
       position: relative;
       perspective: 1400px;
@@ -314,12 +306,8 @@
       padding: 1.2rem;
       text-align: center;
     }
-    .card-3 .num {
-      font-size: 2.4rem; font-weight: 800; color: var(--gold); line-height: 1;
-    }
-    .card-3 .lbl {
-      font-size: 0.7rem; letter-spacing: 2px; text-transform: uppercase; color: #ccc; margin-top: 0.4rem;
-    }
+    .card-3 .num { font-size: 2.4rem; font-weight: 800; color: var(--gold); line-height: 1; }
+    .card-3 .lbl { font-size: 0.7rem; letter-spacing: 2px; text-transform: uppercase; color: #ccc; margin-top: 0.4rem; }
     .glow-orb {
       position: absolute;
       width: 340px; height: 340px; border-radius: 50%;
@@ -362,7 +350,7 @@
       margin-top: 0.6rem;
     }
 
-    /* ========== STORY SECTION ========== */
+    /* ========== STORY ========== */
     .story-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -377,9 +365,7 @@
       box-shadow: 0 30px 70px rgba(0,0,0,0.55);
     }
     .story-image img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
+      width: 100%; height: 100%; object-fit: cover;
       transition: transform 0.8s var(--transition);
       filter: grayscale(20%);
     }
@@ -392,8 +378,7 @@
     }
     .story-badge {
       position: absolute;
-      bottom: 1.5rem;
-      left: 1.5rem;
+      bottom: 1.5rem; left: 1.5rem;
       z-index: 3;
       background: rgba(10,10,10,0.85);
       backdrop-filter: blur(10px);
@@ -406,7 +391,7 @@
     .story-content p { color: #aaa; font-size: 1.05rem; line-height: 1.8; margin-bottom: 1.3rem; }
     .story-content p strong { color: var(--gold); font-weight: 600; }
 
-    /* ========== MISSION / VALUES ========== */
+    /* ========== VALUES ========== */
     .values-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -442,17 +427,11 @@
       display: flex; align-items: center; justify-content: center;
       font-size: 1.5rem; margin-bottom: 1.3rem;
     }
-    .value-card h3 {
-      font-size: 1.15rem; font-weight: 600; margin-bottom: 0.7rem;
-    }
+    .value-card h3 { font-size: 1.15rem; font-weight: 600; margin-bottom: 0.7rem; }
     .value-card p { font-size: 0.92rem; color: #999; line-height: 1.65; }
 
-    /* ========== WHY CHOOSE US ========== */
-    .why-section {
-      background: var(--black-soft);
-      position: relative;
-      overflow: hidden;
-    }
+    /* ========== WHY CHOOSE ========== */
+    .why-section { background: var(--black-soft); position: relative; overflow: hidden; }
     .why-section::before {
       content: '';
       position: absolute; top: -50%; right: -20%;
@@ -470,9 +449,7 @@
     }
     .why-list { display: flex; flex-direction: column; gap: 1.4rem; }
     .why-item {
-      display: flex;
-      gap: 1.2rem;
-      align-items: flex-start;
+      display: flex; gap: 1.2rem; align-items: flex-start;
       padding: 1.2rem 1.4rem;
       background: rgba(30,30,30,0.6);
       border: 1px solid rgba(201,168,76,0.15);
@@ -642,7 +619,7 @@
       .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
       .hero-card-stack { max-width: 300px; height: 300px; }
     }
-    @media (max-width: 520px) {
+    @media (max-width: 560px) {
       .hero-card-stack { max-width: 250px; height: 250px; }
       .card-3 .num { font-size: 1.8rem; }
       .stats-grid { grid-template-columns: 1fr 1fr; gap: 1.4rem; }
@@ -666,10 +643,10 @@
         <li><a href="services.html">Services</a></li>
         <li><a href="why-us.html">Why Us</a></li>
         <li><a href="process.html">Process</a></li>
-        <li><a href="index.html#faq">FAQ</a></li>
+        <li><a href="faq.html">FAQ</a></li>
       </ul>
-      <a href="#consultation" class="btn nav-cta">Free Consultation</a>
-      <button class="hamburger" id="hamburger" aria-label="Menu">
+      <a href="consultation.html" class="btn nav-cta">Free Consultation</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -685,7 +662,7 @@
         <h1 class="fade-up">We Build <em>Digital Empires</em> for Ambitious Brands.</h1>
         <p class="fade-up">DigitalRanchi is a premium digital strategy agency helping businesses worldwide grow with data-driven marketing, cinematic web experiences, and relentless focus on results.</p>
         <div class="hero-actions fade-up">
-        <a href="consultation.html" class="btn">Get a Free Consultation</a>
+          <a href="consultation.html" class="btn">Get a Free Consultation</a>
           <a href="services.html" class="btn btn-outline">Our Services</a>
         </div>
       </div>
@@ -734,7 +711,7 @@
     </div>
   </section>
 
-  <!-- ========== STORY SECTION ========== -->
+  <!-- ========== STORY ========== -->
   <section class="section" id="story">
     <div class="container">
       <div class="story-grid">
@@ -757,7 +734,7 @@
     </div>
   </section>
 
-  <!-- ========== MISSION / VALUES ========== -->
+  <!-- ========== VALUES ========== -->
   <section class="section" style="background: var(--black-soft);" id="values">
     <div class="container">
       <h2 class="section-title fade-up">What Drives Us</h2>
@@ -787,7 +764,7 @@
     </div>
   </section>
 
-  <!-- ========== WHY CHOOSE US ========== -->
+  <!-- ========== WHY CHOOSE ========== -->
   <section class="section why-section" id="why">
     <div class="container">
       <div class="why-grid">
@@ -888,7 +865,7 @@
     <div class="container">
       <h2 class="fade-up">Let's Build Your Digital Empire</h2>
       <p class="fade-up">Get a free 30-minute consultation. We'll audit your current presence and outline a clear growth roadmap — no obligations.</p>
-      <a href="mailto:hello@digitalranchi.com?subject=Free%20Consultation%20Request" class="btn fade-up">Get a Free Consultation</a>
+      <a href="consultation.html" class="btn fade-up">Get a Free Consultation</a>
     </div>
   </section>
 
@@ -916,14 +893,14 @@
             <li><a href="about.html">About</a></li>
             <li><a href="why-us.html">Why Us</a></li>
             <li><a href="process.html">Process</a></li>
-            <li><a href="index.html#faq">FAQ</a></li>
+            <li><a href="faq.html">FAQ</a></li>
           </ul>
         </div>
         <div>
           <h4>Contact</h4>
           <ul class="footer-links">
-            <li><a href="mailto:hello@digitalranchi.com">hello@digitalranchi.com</a></li>
-            <li><a href="#consultation">Free Consultation</a></li>
+            <li><a href="https://wa.me/919523361987" target="_blank" rel="noopener">WhatsApp: +91 95233 61987</a></li>
+            <li><a href="consultation.html">Free Consultation</a></li>
           </ul>
         </div>
       </div>
@@ -939,39 +916,33 @@
     // Navbar scroll effect
     const navbar = document.getElementById('navbar');
     window.addEventListener('scroll', () => {
-      if (window.scrollY > 50) {
-        navbar.classList.add('scrolled');
-      } else {
-        navbar.classList.remove('scrolled');
-      }
+      navbar.classList.toggle('scrolled', window.scrollY > 50);
     });
 
     // Hamburger menu
     const hamburger = document.getElementById('hamburger');
     const navLinks = document.getElementById('navLinks');
     hamburger.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
       hamburger.classList.toggle('active');
-      navLinks.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
     });
     document.querySelectorAll('.nav-links a').forEach(link => {
       link.addEventListener('click', () => {
         hamburger.classList.remove('active');
         navLinks.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
       });
     });
 
     // Intersection Observer for animations
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-        }
+        if (entry.isIntersecting) entry.target.classList.add('visible');
       });
     }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
 
     document.querySelectorAll('.fade-up, .fade-in, .fade-left, .fade-right').forEach(el => observer.observe(el));
-
-    // Ensure hero elements are visible immediately
     window.addEventListener('load', () => {
       document.querySelectorAll('.page-hero .fade-up, .page-hero .fade-in').forEach(el => el.classList.add('visible'));
     });
