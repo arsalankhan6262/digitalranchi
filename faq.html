@@ -136,7 +136,13 @@
         "name": "DigitalRanchi",
         "url": "https://digitalranchi.com",
         "logo": "https://digitalranchi.com/logo.png",
-        "address": { "@type": "PostalAddress", "addressCountry": "Worldwide" }
+        "address": { "@type": "PostalAddress", "addressCountry": "Worldwide" },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "telephone": "+91-95233-61987",
+          "availableLanguage": ["English", "Hindi"]
+        }
       },
       {
         "@type": "BreadcrumbList",
@@ -184,6 +190,15 @@
     ::-webkit-scrollbar-track { background: var(--black); }
     ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 10px; }
 
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
     /* ========== UTILITIES ========== */
     .container { max-width: 1280px; margin: 0 auto; padding: 0 2rem; }
     .section { padding: 6rem 0; position: relative; }
@@ -219,6 +234,7 @@
       position: relative;
       overflow: hidden;
       box-shadow: 0 0 20px rgba(201, 168, 76, 0.2);
+      font-family: inherit;
     }
     .btn:hover {
       background: var(--gold-light);
@@ -232,6 +248,7 @@
       box-shadow: none;
     }
     .btn-outline:hover { background: var(--gold); color: var(--black); box-shadow: 0 0 30px rgba(201, 168, 76, 0.4); }
+    .btn:focus-visible { outline: 2px solid var(--gold-light); outline-offset: 3px; }
 
     /* ========== ANIMATIONS ========== */
     .fade-up { opacity: 0; transform: translateY(40px); transition: opacity 1s var(--transition), transform 1s var(--transition); }
@@ -336,7 +353,7 @@
       max-width: 560px; line-height: 1.75; margin-bottom: 2rem;
     }
 
-    /* Hero visual — 3D question mark orb */
+    /* Hero visual */
     .hero-visual {
       position: relative;
       display: flex;
@@ -439,7 +456,6 @@
       position: relative;
       z-index: 2;
     }
-    /* Category filter */
     .faq-categories {
       position: sticky;
       top: 100px;
@@ -491,7 +507,6 @@
     }
     .cat-btn.active .cat-count { color: var(--gold); background: rgba(201,168,76,0.15); }
 
-    /* FAQ list */
     .faq-list { max-width: 820px; }
     .faq-item {
       background: var(--gray);
@@ -522,6 +537,7 @@
       line-height: 1.4;
     }
     .faq-question:hover { color: var(--gold); }
+    .faq-question:focus-visible { outline: 2px solid var(--gold-light); outline-offset: -2px; }
     .faq-icon {
       font-size: 1.3rem;
       color: var(--gold);
@@ -530,11 +546,7 @@
       line-height: 1;
     }
     .faq-item.open .faq-icon { transform: rotate(45deg); }
-    .faq-answer {
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.5s var(--transition);
-    }
+    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.5s var(--transition); }
     .faq-answer-inner {
       padding: 0 1.6rem 1.5rem;
       font-size: 0.93rem;
@@ -580,25 +592,25 @@
     }
     .still-questions .btn { position: relative; z-index: 2; }
 
-    /* ========== CTA ========== */
-    .cta-section {
+    /* ========== FINAL CTA ========== */
+    .final-cta {
       padding: 6rem 0;
       background: var(--black);
       text-align: center;
     }
-    .cta-section h2 {
+    .final-cta h2 {
       font-size: clamp(2rem, 5vw, 3rem);
       font-weight: 700;
       margin-bottom: 1rem;
       letter-spacing: -0.02em;
     }
-    .cta-section p {
+    .final-cta p {
       color: #aaa;
       max-width: 520px;
       margin: 0 auto 2.5rem;
       font-size: 1.05rem;
     }
-    .cta-section .btn { padding: 1.1rem 3rem; font-size: 1.05rem; }
+    .final-cta .btn { padding: 1.1rem 3rem; font-size: 1.05rem; }
 
     /* ========== FOOTER ========== */
     .footer {
@@ -693,8 +705,8 @@
         <li><a href="process.html">Process</a></li>
         <li><a href="faq.html" class="active">FAQ</a></li>
       </ul>
-      <a href="#consultation" class="btn nav-cta">Free Consultation</a>
-      <button class="hamburger" id="hamburger" aria-label="Menu">
+      <a href="consultation.html" class="btn nav-cta">Free Consultation</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -746,7 +758,6 @@
         <!-- FAQ list -->
         <div class="faq-list">
 
-          <!-- SERVICES -->
           <div class="faq-item fade-up" data-cat="services">
             <button class="faq-question" aria-expanded="false">
               What services does DigitalRanchi offer?
@@ -783,7 +794,6 @@
             </div>
           </div>
 
-          <!-- PRICING -->
           <div class="faq-item fade-up" data-cat="pricing">
             <button class="faq-question" aria-expanded="false">
               How much do your services cost?
@@ -796,7 +806,6 @@
             </div>
           </div>
 
-          <!-- PROCESS & TIMELINES -->
           <div class="faq-item fade-up" data-cat="process">
             <button class="faq-question" aria-expanded="false">
               How long until I see results?
@@ -833,7 +842,6 @@
             </div>
           </div>
 
-          <!-- RESULTS -->
           <div class="faq-item fade-up" data-cat="results">
             <button class="faq-question" aria-expanded="false">
               How do you measure success?
@@ -846,7 +854,6 @@
             </div>
           </div>
 
-          <!-- WORKING WITH US -->
           <div class="faq-item fade-up" data-cat="working">
             <button class="faq-question" aria-expanded="false">
               Do you work with businesses worldwide?
@@ -905,16 +912,16 @@
     <div class="container">
       <h2 class="fade-up">Still Have Questions?</h2>
       <p class="fade-up">Can't find what you're looking for? Book a free consultation and ask us anything — we're happy to help.</p>
-      <a href="#consultation" class="btn fade-up">Get a Free Consultation</a>
+      <a href="consultation.html" class="btn fade-up">Get a Free Consultation</a>
     </div>
   </section>
 
-  <!-- ========== CTA ========== -->
-  <section class="cta-section" id="consultation">
+  <!-- ========== FINAL CTA ========== -->
+  <section class="final-cta">
     <div class="container">
       <h2 class="fade-up">Ready to Grow Your Business?</h2>
       <p class="fade-up">Book a free 30-minute consultation. We'll audit your digital presence and outline a clear growth roadmap — no obligations.</p>
-      <a href="mailto:hello@digitalranchi.com?subject=Free%20Consultation%20Request" class="btn fade-up">Get a Free Consultation</a>
+      <a href="consultation.html" class="btn fade-up">Get a Free Consultation</a>
     </div>
   </section>
 
@@ -948,8 +955,8 @@
         <div>
           <h4>Contact</h4>
           <ul class="footer-links">
-            <li><a href="mailto:hello@digitalranchi.com">hello@digitalranchi.com</a></li>
-           <a href="consultation.html" class="btn">Get a Free Consultation</a>
+            <li><a href="https://wa.me/919523361987" target="_blank" rel="noopener">WhatsApp: +91 95233 61987</a></li>
+            <li><a href="consultation.html">Free Consultation</a></li>
           </ul>
         </div>
       </div>
@@ -965,39 +972,33 @@
     // Navbar scroll effect
     const navbar = document.getElementById('navbar');
     window.addEventListener('scroll', () => {
-      if (window.scrollY > 50) {
-        navbar.classList.add('scrolled');
-      } else {
-        navbar.classList.remove('scrolled');
-      }
+      navbar.classList.toggle('scrolled', window.scrollY > 50);
     });
 
     // Hamburger menu
     const hamburger = document.getElementById('hamburger');
     const navLinks = document.getElementById('navLinks');
     hamburger.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
       hamburger.classList.toggle('active');
-      navLinks.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
     });
     document.querySelectorAll('.nav-links a').forEach(link => {
       link.addEventListener('click', () => {
         hamburger.classList.remove('active');
         navLinks.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
       });
     });
 
     // Intersection Observer for animations
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-        }
+        if (entry.isIntersecting) entry.target.classList.add('visible');
       });
     }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
 
     document.querySelectorAll('.fade-up, .fade-in, .fade-left, .fade-right').forEach(el => observer.observe(el));
-
-    // Ensure hero elements are visible immediately
     window.addEventListener('load', () => {
       document.querySelectorAll('.page-hero .fade-up, .page-hero .fade-in').forEach(el => el.classList.add('visible'));
     });
