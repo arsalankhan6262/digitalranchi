@@ -2,811 +2,979 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About DIGITALRANCHI | Digital Marketing & Growth Agency</title>
-  <!-- Font Awesome 6 (free) -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-  <!-- Google Fonts: Inter & Poppins -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>About DigitalRanchi | Premium Digital Strategy Agency</title>
+  <meta name="description" content="Learn about DigitalRanchi — a premium digital marketing agency helping businesses worldwide grow with SEO, GEO, AEO, ads, web development and branding.">
+  <meta name="keywords" content="About DigitalRanchi, digital agency, SEO agency, digital marketing team, growth strategy, worldwide digital agency">
+  <meta name="author" content="DigitalRanchi">
+  <meta name="robots" content="index, follow">
+  <!-- Open Graph -->
+  <meta property="og:title" content="About DigitalRanchi | Premium Digital Strategy Agency">
+  <meta property="og:description" content="We are a premium digital agency helping businesses worldwide grow with data-driven strategies and cinematic digital experiences.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://digitalranchi.com/about.html">
+  <meta property="og:image" content="https://digitalranchi.com/og-about.jpg">
+  <meta property="og:site_name" content="DigitalRanchi">
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About DigitalRanchi | Premium Digital Strategy Agency">
+  <meta name="twitter:description" content="Premium digital agency for businesses worldwide. SEO, GEO, AEO, ads, web dev & branding.">
+  <meta name="twitter:image" content="https://digitalranchi.com/og-about.jpg">
+  <!-- Schema: AboutPage + Organization + BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "AboutPage",
+        "@id": "https://digitalranchi.com/about.html#aboutpage",
+        "url": "https://digitalranchi.com/about.html",
+        "name": "About DigitalRanchi",
+        "description": "DigitalRanchi is a premium digital strategy agency helping businesses worldwide grow with SEO, GEO, AEO, paid ads, web development and branding.",
+        "isPartOf": { "@id": "https://digitalranchi.com/#organization" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://digitalranchi.com/#organization",
+        "name": "DigitalRanchi",
+        "url": "https://digitalranchi.com",
+        "logo": "https://digitalranchi.com/logo.png",
+        "description": "Full-service digital marketing agency offering SEO, GEO, AEO, Google Ads, Meta Ads, social media, web development, branding, and training.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "Worldwide"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "email": "hello@digitalranchi.com",
+          "availableLanguage": ["English"]
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://digitalranchi.com/index.html" },
+          { "@type": "ListItem", "position": 2, "name": "About", "item": "https://digitalranchi.com/about.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
+    /* ========== RESET & VARIABLES ========== */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --black: #0a0a0a;
+      --black-soft: #111111;
+      --gold: #c9a84c;
+      --gold-light: #e0c36e;
+      --gold-dark: #8f7a3a;
+      --white: #f5f5f5;
+      --gray: #1e1e1e;
+      --gray-light: #2a2a2a;
+      --border-gold: rgba(201, 168, 76, 0.3);
+      --transition: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      --shadow-gold: 0 0 40px rgba(201, 168, 76, 0.15);
     }
-
+    html { scroll-behavior: smooth; background: var(--black); }
     body {
       font-family: 'Inter', sans-serif;
-      background-color: #fafbfc;
-      color: #1e2a3a;
-      line-height: 1.5;
+      background: var(--black);
+      color: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+      font-weight: 300;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; height: auto; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: var(--black); }
+    ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 10px; }
+
+    /* ========== UTILITIES ========== */
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 2rem; }
+    .section { padding: 6rem 0; position: relative; }
+    .section-title {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 1rem;
+      line-height: 1.15;
+    }
+    .section-sub {
+      color: #aaa;
+      font-size: 1.05rem;
+      max-width: 620px;
+      margin-bottom: 3rem;
+      line-height: 1.7;
+    }
+    .gold-text { color: var(--gold); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.9rem 2.2rem;
+      border-radius: 40px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      letter-spacing: 0.3px;
+      transition: all 0.4s var(--transition);
+      cursor: pointer;
+      border: none;
+      background: var(--gold);
+      color: var(--black);
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 0 20px rgba(201, 168, 76, 0.2);
+    }
+    .btn:hover {
+      background: var(--gold-light);
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(201, 168, 76, 0.4);
+    }
+    .btn-outline {
+      background: transparent;
+      border: 1.5px solid var(--gold);
+      color: var(--gold);
+      box-shadow: none;
+    }
+    .btn-outline:hover { background: var(--gold); color: var(--black); box-shadow: 0 0 30px rgba(201, 168, 76, 0.4); }
+
+    /* ========== ANIMATIONS ========== */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 1s var(--transition), transform 1s var(--transition);
+    }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+    .fade-in { opacity: 0; transition: opacity 1.2s var(--transition); }
+    .fade-in.visible { opacity: 1; }
+    .fade-left { opacity: 0; transform: translateX(-50px); transition: opacity 1s var(--transition), transform 1s var(--transition); }
+    .fade-left.visible { opacity: 1; transform: translateX(0); }
+    .fade-right { opacity: 0; transform: translateX(50px); transition: opacity 1s var(--transition), transform 1s var(--transition); }
+    .fade-right.visible { opacity: 1; transform: translateX(0); }
+
+    /* ========== NAVBAR ========== */
+    .navbar {
+      position: fixed;
+      top: 0; left: 0; width: 100%;
+      z-index: 1000;
+      padding: 1rem 0;
+      transition: background 0.4s var(--transition), padding 0.4s var(--transition);
+    }
+    .navbar.scrolled {
+      background: rgba(10, 10, 10, 0.85);
+      backdrop-filter: blur(12px);
+      padding: 0.6rem 0;
+      border-bottom: 1px solid var(--border-gold);
+    }
+    .nav-container { display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-size: 1.8rem; font-weight: 800; letter-spacing: -0.02em; color: var(--white); }
+    .logo span { color: var(--gold); }
+    .nav-links { display: flex; gap: 2.5rem; align-items: center; }
+    .nav-links a {
+      font-size: 0.9rem; font-weight: 500; letter-spacing: 0.5px;
+      color: #ddd; transition: color 0.3s; position: relative;
+    }
+    .nav-links a::after {
+      content: ''; position: absolute; bottom: -6px; left: 0;
+      width: 0; height: 2px; background: var(--gold);
+      transition: width 0.3s var(--transition);
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-links a:hover::after { width: 100%; }
+    .nav-links a.active { color: var(--gold); }
+    .nav-links a.active::after { width: 100%; }
+    .nav-cta { padding: 0.6rem 1.6rem; font-size: 0.85rem; }
+    .hamburger {
+      display: none; flex-direction: column; gap: 5px;
+      cursor: pointer; background: none; border: none; padding: 6px;
+    }
+    .hamburger span {
+      width: 28px; height: 2px; background: var(--white);
+      transition: all 0.3s var(--transition); display: block;
+    }
+    .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+    .hamburger.active span:nth-child(2) { opacity: 0; }
+    .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+    /* ========== PAGE HERO ========== */
+    .page-hero {
+      min-height: 70vh;
+      display: flex;
+      align-items: center;
+      padding: 9rem 0 4rem;
+      position: relative;
+      overflow: hidden;
+      background: radial-gradient(circle at 75% 40%, rgba(201,168,76,0.10) 0%, transparent 55%);
+    }
+    .page-hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(rgba(201,168,76,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(201,168,76,0.03) 1px, transparent 1px);
+      background-size: 60px 60px;
+      mask-image: radial-gradient(circle at 50% 50%, black, transparent 75%);
+      -webkit-mask-image: radial-gradient(circle at 50% 50%, black, transparent 75%);
+      pointer-events: none;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 3rem;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+    .breadcrumb {
+      font-size: 0.8rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #777;
+      margin-bottom: 1.2rem;
+    }
+    .breadcrumb a { color: var(--gold); transition: opacity 0.3s; }
+    .breadcrumb a:hover { opacity: 0.7; }
+    .breadcrumb span { color: #555; margin: 0 0.5rem; }
+    .page-hero h1 {
+      font-size: clamp(2.6rem, 6vw, 4.2rem);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin-bottom: 1.5rem;
+    }
+    .page-hero h1 em {
+      font-style: normal;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold-dark));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .page-hero p {
+      font-size: 1.12rem;
+      color: #bbb;
+      max-width: 540px;
+      line-height: 1.75;
+      margin-bottom: 2.2rem;
+    }
+    .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+
+    /* Hero visual — 3D layered card */
+    .hero-visual {
+      position: relative;
+      perspective: 1400px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 420px;
+    }
+    .hero-card-stack {
+      position: relative;
+      width: 100%;
+      max-width: 420px;
+      height: 420px;
+      transform-style: preserve-3d;
+      animation: floatStack 7s ease-in-out infinite alternate;
+    }
+    @keyframes floatStack {
+      0% { transform: rotateY(-12deg) rotateX(6deg) translateY(0); }
+      100% { transform: rotateY(-4deg) rotateX(2deg) translateY(-18px); }
+    }
+    .hero-card-stack .card {
+      position: absolute;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1px solid var(--border-gold);
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.6), 0 0 40px rgba(201,168,76,0.08);
+    }
+    .hero-card-stack .card img {
+      width: 100%; height: 100%; object-fit: cover;
+      filter: grayscale(30%) contrast(1.05);
+    }
+    .hero-card-stack .card::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(180deg, transparent 40%, rgba(10,10,10,0.85) 100%);
+    }
+    .card-1 { width: 78%; height: 78%; top: 0; left: 0; z-index: 3; }
+    .card-2 { width: 70%; height: 70%; bottom: 0; right: 0; z-index: 2; transform: translateZ(-40px); }
+    .card-3 {
+      width: 46%; height: 46%; bottom: 8%; left: 0; z-index: 4;
+      border-radius: 18px;
+      display: flex; flex-direction: column; justify-content: center; align-items: center;
+      background: rgba(10,10,10,0.8);
+      backdrop-filter: blur(10px);
+      padding: 1.2rem;
+      text-align: center;
+    }
+    .card-3 .num {
+      font-size: 2.4rem; font-weight: 800; color: var(--gold); line-height: 1;
+    }
+    .card-3 .lbl {
+      font-size: 0.7rem; letter-spacing: 2px; text-transform: uppercase; color: #ccc; margin-top: 0.4rem;
+    }
+    .glow-orb {
+      position: absolute;
+      width: 340px; height: 340px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(201,168,76,0.22), transparent 70%);
+      filter: blur(50px);
+      top: -10%; right: -10%;
+      animation: pulseOrb 6s ease-in-out infinite alternate;
+      pointer-events: none;
+    }
+    @keyframes pulseOrb {
+      0% { transform: scale(1); opacity: 0.6; }
+      100% { transform: scale(1.25); opacity: 0.9; }
     }
 
-    h1, h2, h3, h4 {
-      font-family: 'Poppins', sans-serif;
-      font-weight: 600;
+    /* ========== STATS BAR ========== */
+    .stats-bar {
+      padding: 3rem 0;
+      background: var(--black-soft);
+      border-top: 1px solid var(--border-gold);
+      border-bottom: 1px solid var(--border-gold);
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2rem;
+      text-align: center;
+    }
+    .stat-item .stat-num {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      font-weight: 800;
+      color: var(--gold);
+      line-height: 1;
       letter-spacing: -0.02em;
     }
-
-    .container {
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 0 24px;
-    }
-
-    /* header / nav placeholder – simple clean */
-    .site-header {
-      background: #ffffff;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.02);
-      padding: 16px 0;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-
-    .header-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .logo {
-      font-size: 1.6rem;
-      font-weight: 700;
-      color: #0b2b4c;
-      letter-spacing: -0.03em;
-    }
-
-    .logo span {
-      color: #2563eb;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 32px;
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: #1e2a3a;
-      font-weight: 500;
-      font-size: 0.95rem;
-      transition: color 0.2s;
-    }
-
-    .nav-links a:hover,
-    .nav-links a.active {
-      color: #2563eb;
-    }
-
-    .btn-outline {
-      border: 1.5px solid #2563eb;
-      background: transparent;
-      padding: 10px 22px;
-      border-radius: 40px;
-      font-weight: 600;
-      font-size: 0.9rem;
-      color: #2563eb;
-      transition: 0.2s;
-    }
-
-    .btn-outline:hover {
-      background: #2563eb;
-      color: white;
-    }
-
-    /* Hero section */
-    .about-hero {
-      background: linear-gradient(135deg, #f0f6ff 0%, #ffffff 100%);
-      padding: 70px 0 60px;
-      border-bottom: 1px solid #eef2f6;
-    }
-
-    .hero-grid {
-      display: flex;
-      align-items: center;
-      gap: 48px;
-      flex-wrap: wrap;
-    }
-
-    .hero-content {
-      flex: 1 1 400px;
-    }
-
-    .hero-content .eyebrow {
-      font-size: 0.85rem;
-      font-weight: 600;
+    .stat-item .stat-label {
+      font-size: 0.8rem;
+      letter-spacing: 1.5px;
       text-transform: uppercase;
-      letter-spacing: 1px;
-      color: #2563eb;
-      margin-bottom: 16px;
+      color: #999;
+      margin-top: 0.6rem;
     }
 
-    .hero-content h1 {
-      font-size: 2.8rem;
-      line-height: 1.2;
-      margin-bottom: 24px;
-      color: #0b2b4c;
+    /* ========== STORY SECTION ========== */
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
     }
-
-    .hero-content p {
-      font-size: 1.1rem;
-      color: #3f4b5b;
-      max-width: 540px;
-      margin-bottom: 24px;
-    }
-
-    .hero-image {
-      flex: 1 1 300px;
-      text-align: center;
-    }
-
-    .hero-image img {
-      max-width: 100%;
-      height: auto;
+    .story-image {
+      position: relative;
       border-radius: 24px;
-      box-shadow: 0 25px 40px -15px rgba(0,0,0,0.15);
+      overflow: hidden;
+      border: 1px solid var(--border-gold);
+      box-shadow: 0 30px 70px rgba(0,0,0,0.55);
     }
-
-    /* About intro block */
-    .about-intro {
-      padding: 70px 0;
-    }
-
-    .section-header {
-      text-align: center;
-      max-width: 780px;
-      margin: 0 auto 50px;
-    }
-
-    .section-header .tag {
-      color: #2563eb;
-      font-weight: 600;
-      font-size: 0.85rem;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      margin-bottom: 12px;
-    }
-
-    .section-header h2 {
-      font-size: 2.2rem;
-      color: #0b2b4c;
-      margin-bottom: 16px;
-    }
-
-    .section-header p {
-      color: #4a5a6a;
-      font-size: 1.05rem;
-    }
-
-    .two-col {
-      display: flex;
-      gap: 48px;
-      flex-wrap: wrap;
-      align-items: center;
-    }
-
-    .two-col .col {
-      flex: 1 1 300px;
-    }
-
-    .feature-list {
-      list-style: none;
-      margin-top: 24px;
-    }
-
-    .feature-list li {
-      display: flex;
-      gap: 14px;
-      margin-bottom: 16px;
-      font-weight: 500;
-    }
-
-    .feature-list i {
-      color: #2563eb;
-      font-size: 1.2rem;
-      margin-top: 3px;
-    }
-
-    .image-card img {
+    .story-image img {
       width: 100%;
-      border-radius: 24px;
-      box-shadow: 0 20px 35px -10px rgba(0,0,0,0.1);
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.8s var(--transition);
+      filter: grayscale(20%);
     }
-
-    /* Work approach (4 icons) */
-    .approach-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 30px;
-      margin-top: 40px;
+    .story-image:hover img { transform: scale(1.06); }
+    .story-image::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(135deg, rgba(201,168,76,0.14), transparent 60%);
+      pointer-events: none;
     }
-
-    .approach-item {
-      background: white;
-      padding: 28px 20px;
-      border-radius: 24px;
-      text-align: center;
-      box-shadow: 0 8px 25px rgba(0,0,0,0.02);
-      border: 1px solid #eef2f6;
-      transition: all 0.2s;
+    .story-badge {
+      position: absolute;
+      bottom: 1.5rem;
+      left: 1.5rem;
+      z-index: 3;
+      background: rgba(10,10,10,0.85);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--border-gold);
+      border-radius: 14px;
+      padding: 1rem 1.4rem;
     }
+    .story-badge .b-num { font-size: 1.6rem; font-weight: 800; color: var(--gold); line-height: 1; }
+    .story-badge .b-txt { font-size: 0.72rem; letter-spacing: 1.5px; text-transform: uppercase; color: #ccc; margin-top: 0.3rem; }
+    .story-content p { color: #aaa; font-size: 1.05rem; line-height: 1.8; margin-bottom: 1.3rem; }
+    .story-content p strong { color: var(--gold); font-weight: 600; }
 
-    .approach-item i {
-      font-size: 2.4rem;
-      color: #2563eb;
-      margin-bottom: 18px;
-    }
-
-    .approach-item h4 {
-      font-size: 1.2rem;
-      margin-bottom: 10px;
-    }
-
-    .approach-item p {
-      color: #5b6b7b;
-      font-size: 0.9rem;
-    }
-
-    /* Why choose us (cards) */
-    .why-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 28px;
-      margin-top: 40px;
-    }
-
-    .why-card {
-      background: white;
-      border-radius: 24px;
-      padding: 32px 24px;
-      border: 1px solid #eef2f6;
-      box-shadow: 0 12px 30px -8px rgba(0,0,0,0.04);
-      transition: 0.2s;
-    }
-
-    .why-card i {
-      font-size: 2rem;
-      color: #2563eb;
-      margin-bottom: 22px;
-    }
-
-    .why-card h4 {
-      font-size: 1.25rem;
-      margin-bottom: 12px;
-      color: #0b2b4c;
-    }
-
-    .why-card p {
-      color: #4f5f6f;
-      font-size: 0.95rem;
-      line-height: 1.6;
-    }
-
-    /* Process steps */
-    .process-steps {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 24px;
-      margin-top: 40px;
-    }
-
-    .step {
-      flex: 1 1 150px;
-      max-width: 200px;
-      text-align: center;
-      background: white;
-      padding: 28px 12px;
-      border-radius: 40px 40px 20px 20px;
-      border: 1px solid #eef2f6;
-      box-shadow: 0 5px 15px rgba(0,0,0,0.02);
-    }
-
-    .step .number {
-      font-size: 2.2rem;
-      font-weight: 700;
-      color: #2563eb;
-      opacity: 0.4;
-      font-family: 'Poppins', sans-serif;
-      margin-bottom: 8px;
-    }
-
-    .step h4 {
-      font-size: 1.1rem;
-      margin-bottom: 8px;
-    }
-
-    .step p {
-      font-size: 0.85rem;
-      color: #5f6f7f;
-    }
-
-    /* Search types (3 column cards) */
-    .search-grid {
+    /* ========== MISSION / VALUES ========== */
+    .values-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 30px;
-      margin-top: 40px;
+      gap: 1.5rem;
+      margin-top: 2rem;
     }
+    .value-card {
+      background: var(--gray);
+      border: 1px solid var(--border-gold);
+      border-radius: 20px;
+      padding: 2.2rem 1.8rem;
+      transition: all 0.5s var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+    .value-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; width: 100%; height: 3px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      opacity: 0; transition: opacity 0.4s;
+    }
+    .value-card:hover {
+      transform: translateY(-8px);
+      border-color: var(--gold);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.5), 0 0 30px rgba(201,168,76,0.1);
+    }
+    .value-card:hover::before { opacity: 1; }
+    .value-icon {
+      width: 54px; height: 54px;
+      border-radius: 14px;
+      background: rgba(201,168,76,0.1);
+      border: 1px solid var(--border-gold);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.5rem; margin-bottom: 1.3rem;
+    }
+    .value-card h3 {
+      font-size: 1.15rem; font-weight: 600; margin-bottom: 0.7rem;
+    }
+    .value-card p { font-size: 0.92rem; color: #999; line-height: 1.65; }
 
-    .search-card {
-      background: white;
-      padding: 32px 24px;
+    /* ========== WHY CHOOSE US ========== */
+    .why-section {
+      background: var(--black-soft);
+      position: relative;
+      overflow: hidden;
+    }
+    .why-section::before {
+      content: '';
+      position: absolute; top: -50%; right: -20%;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(201,168,76,0.06), transparent 70%);
+      pointer-events: none;
+    }
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+    .why-list { display: flex; flex-direction: column; gap: 1.4rem; }
+    .why-item {
+      display: flex;
+      gap: 1.2rem;
+      align-items: flex-start;
+      padding: 1.2rem 1.4rem;
+      background: rgba(30,30,30,0.6);
+      border: 1px solid rgba(201,168,76,0.15);
+      border-radius: 16px;
+      transition: all 0.4s var(--transition);
+    }
+    .why-item:hover {
+      border-color: var(--gold);
+      transform: translateX(6px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    }
+    .why-num {
+      font-size: 1.1rem; font-weight: 800; color: var(--gold);
+      min-width: 36px; height: 36px; border-radius: 10px;
+      background: rgba(201,168,76,0.1);
+      border: 1px solid var(--border-gold);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .why-item h3 { font-size: 1rem; font-weight: 600; margin-bottom: 0.3rem; }
+    .why-item p { font-size: 0.88rem; color: #999; line-height: 1.6; }
+    .why-image {
+      position: relative;
       border-radius: 24px;
-      border: 1px solid #eef2f6;
-      box-shadow: 0 12px 30px -10px rgba(0,0,0,0.04);
+      overflow: hidden;
+      border: 1px solid var(--border-gold);
+      box-shadow: 0 30px 70px rgba(0,0,0,0.55);
+    }
+    .why-image img {
+      width: 100%; height: 100%; object-fit: cover;
+      filter: grayscale(25%);
+      transition: transform 0.8s var(--transition);
+    }
+    .why-image:hover img { transform: scale(1.05); }
+    .why-image::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(180deg, transparent 50%, rgba(10,10,10,0.8));
+      pointer-events: none;
     }
 
-    .search-card i {
-      font-size: 2rem;
-      color: #2563eb;
-      margin-bottom: 20px;
-    }
-
-    .search-card h4 {
-      font-size: 1.3rem;
-      margin-bottom: 12px;
-    }
-
-    .search-card p {
-      color: #4f5f6f;
-      margin-bottom: 20px;
-      font-size: 0.95rem;
-    }
-
-    .search-card ul {
-      list-style: none;
-    }
-
-    .search-card li {
-      padding: 6px 0;
-      display: flex;
-      gap: 10px;
-      font-size: 0.9rem;
-      color: #2e3b4b;
-    }
-
-    .search-card li i {
-      font-size: 0.8rem;
-      color: #2563eb;
-      margin-top: 6px;
-    }
-
-    /* Industries chips */
-    .industry-chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 30px;
-      justify-content: center;
-    }
-
-    .chip {
-      background: white;
-      padding: 10px 22px;
-      border-radius: 40px;
-      border: 1px solid #dce5f0;
-      font-weight: 500;
-      font-size: 0.95rem;
-      color: #1e2a3a;
-      transition: all 0.2s;
-    }
-
-    .chip:hover {
-      background: #2563eb;
-      color: white;
-      border-color: #2563eb;
-    }
-
-    /* Results cards */
-    .results-grid {
+    /* ========== TEAM ========== */
+    .team-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 24px;
-      margin-top: 40px;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.8rem;
+      margin-top: 2rem;
     }
-
-    .result-card {
-      background: white;
-      padding: 28px 22px;
+    .team-card {
+      background: var(--gray);
+      border: 1px solid var(--border-gold);
       border-radius: 20px;
-      border-left: 4px solid #2563eb;
-      box-shadow: 0 8px 20px rgba(0,0,0,0.02);
-      border: 1px solid #eef2f6;
-      border-left-width: 5px;
+      overflow: hidden;
+      transition: all 0.5s var(--transition);
+    }
+    .team-card:hover {
+      transform: translateY(-8px);
+      border-color: var(--gold);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.5), 0 0 30px rgba(201,168,76,0.1);
+    }
+    .team-img {
+      position: relative;
+      aspect-ratio: 1 / 1;
+      overflow: hidden;
+    }
+    .team-img img {
+      width: 100%; height: 100%; object-fit: cover;
+      filter: grayscale(60%);
+      transition: filter 0.6s var(--transition), transform 0.8s var(--transition);
+    }
+    .team-card:hover .team-img img {
+      filter: grayscale(0%);
+      transform: scale(1.07);
+    }
+    .team-img::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(180deg, transparent 55%, rgba(10,10,10,0.9));
+      pointer-events: none;
+    }
+    .team-info { padding: 1.4rem 1.5rem 1.6rem; text-align: center; }
+    .team-info h3 { font-size: 1.08rem; font-weight: 600; margin-bottom: 0.25rem; }
+    .team-info .role {
+      font-size: 0.78rem; letter-spacing: 1.5px; text-transform: uppercase;
+      color: var(--gold);
     }
 
-    .result-card h4 {
-      font-size: 1.15rem;
-      margin-bottom: 10px;
-    }
-
-    .result-card p {
-      color: #4f5f6f;
-      font-size: 0.9rem;
-    }
-
-    /* Testimonial placeholder */
-    .testimonial-placeholder {
-      background: #f1f6fd;
-      border-radius: 30px;
-      padding: 60px 30px;
+    /* ========== CTA ========== */
+    .cta-section {
+      padding: 6rem 0;
+      background: radial-gradient(circle at 50% 50%, rgba(201,168,76,0.07) 0%, transparent 70%);
       text-align: center;
-      margin: 50px 0;
     }
-
-    .testimonial-placeholder i {
-      font-size: 3rem;
-      color: #2563eb;
-      opacity: 0.7;
-      margin-bottom: 20px;
+    .cta-section h2 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 700;
+      margin-bottom: 1rem;
+      letter-spacing: -0.02em;
     }
-
-    .testimonial-placeholder p {
-      font-size: 1.2rem;
-      color: #1e2a3a;
-      font-weight: 500;
-    }
-
-    .testimonial-placeholder .small {
-      font-size: 0.9rem;
-      color: #5f6f7f;
-      margin-top: 12px;
-    }
-
-    /* FAQ (minimal) */
-    .faq-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 30px;
-      margin-top: 30px;
-    }
-
-    .faq-item {
-      background: white;
-      padding: 22px 24px;
-      border-radius: 20px;
-      border: 1px solid #eef2f6;
-    }
-
-    .faq-item h4 {
+    .cta-section p {
+      color: #aaa;
+      max-width: 520px;
+      margin: 0 auto 2.5rem;
       font-size: 1.05rem;
-      margin-bottom: 12px;
-      color: #0b2b4c;
     }
+    .cta-section .btn { padding: 1.1rem 3rem; font-size: 1.05rem; }
 
-    .faq-item p {
-      color: #4f5f6f;
-      font-size: 0.92rem;
-      line-height: 1.6;
+    /* ========== FOOTER ========== */
+    .footer {
+      background: #050505;
+      padding: 4rem 0 2rem;
+      border-top: 1px solid var(--border-gold);
     }
-
-    /* CTA banner */
-    .cta-banner {
-      background: #0b2b4c;
-      color: white;
-      border-radius: 40px;
-      padding: 55px 40px;
-      text-align: center;
-      margin: 70px 0;
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 3rem;
+      margin-bottom: 3rem;
     }
-
-    .cta-banner h2 {
-      color: white;
-      font-size: 2rem;
-      margin-bottom: 16px;
+    .footer-brand p {
+      color: #888; font-size: 0.9rem;
+      max-width: 300px; margin-top: 1rem; line-height: 1.7;
     }
-
-    .cta-banner p {
-      color: #cbd5e1;
-      max-width: 620px;
-      margin: 0 auto 30px;
+    .footer h4 {
+      font-size: 0.9rem; font-weight: 600; color: var(--gold);
+      letter-spacing: 1px; text-transform: uppercase; margin-bottom: 1.2rem;
     }
-
-    .btn-primary {
-      background: #2563eb;
-      color: white;
-      padding: 14px 42px;
-      border-radius: 40px;
-      font-weight: 600;
-      text-decoration: none;
-      display: inline-block;
-      border: none;
-      transition: 0.2s;
+    .footer-links li { margin-bottom: 0.6rem; }
+    .footer-links a { font-size: 0.9rem; color: #999; transition: color 0.3s; }
+    .footer-links a:hover { color: var(--gold); }
+    .footer-bottom {
+      border-top: 1px solid #1a1a1a;
+      padding-top: 2rem;
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 1rem;
+      font-size: 0.85rem; color: #666;
     }
+    .footer-bottom a { color: var(--gold); }
 
-    .btn-primary:hover {
-      background: #1e4fc7;
+    /* ========== RESPONSIVE ========== */
+    @media (max-width: 1024px) {
+      .hero-grid { grid-template-columns: 1fr; text-align: center; gap: 2.5rem; }
+      .page-hero p { margin-left: auto; margin-right: auto; }
+      .hero-actions { justify-content: center; }
+      .hero-card-stack { max-width: 360px; height: 360px; margin: 0 auto; }
+      .story-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+      .why-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+      .why-image { order: -1; }
     }
-
-    /* footer */
-    .site-footer {
-      background: #ffffff;
-      border-top: 1px solid #eef2f6;
-      padding: 40px 0;
-      text-align: center;
-      color: #5b6b7b;
-      font-size: 0.9rem;
-    }
-
-    /* responsiveness */
     @media (max-width: 768px) {
       .nav-links {
-        display: none;
+        position: fixed; top: 0; right: -100%;
+        width: 70%; height: 100vh;
+        background: rgba(10,10,10,0.98);
+        backdrop-filter: blur(20px);
+        flex-direction: column; justify-content: center; gap: 2.5rem;
+        transition: right 0.5s var(--transition);
+        border-left: 1px solid var(--border-gold);
       }
-      .hero-content h1 {
-        font-size: 2.2rem;
-      }
-      .section-header h2 {
-        font-size: 1.8rem;
-      }
-      .two-col {
-        flex-direction: column;
-      }
-      .cta-banner {
-        padding: 40px 24px;
-      }
+      .nav-links.open { right: 0; }
+      .hamburger { display: flex; z-index: 1001; }
+      .nav-cta { display: none; }
+      .container { padding: 0 1.5rem; }
+      .section { padding: 4.5rem 0; }
+      .page-hero { padding: 7.5rem 0 3rem; min-height: auto; }
+      .stats-grid { grid-template-columns: 1fr 1fr; gap: 1.8rem; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+      .hero-card-stack { max-width: 300px; height: 300px; }
     }
-
-    /* spacing utilities */
-    .mt-2 { margin-top: 16px; }
-    .mt-4 { margin-top: 40px; }
-    .mb-4 { margin-bottom: 40px; }
-    .text-center { text-align: center; }
+    @media (max-width: 520px) {
+      .hero-card-stack { max-width: 250px; height: 250px; }
+      .card-3 .num { font-size: 1.8rem; }
+      .stats-grid { grid-template-columns: 1fr 1fr; gap: 1.4rem; }
+      .footer-grid { grid-template-columns: 1fr; text-align: center; }
+      .footer-brand p { margin-left: auto; margin-right: auto; }
+      .hero-actions { flex-direction: column; align-items: center; }
+      .btn { width: 100%; max-width: 300px; }
+      .story-badge { bottom: 1rem; left: 1rem; padding: 0.8rem 1.1rem; }
+    }
   </style>
 </head>
 <body>
 
-  <!-- Header / navigation (simplified but matches) -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <div class="logo">DIGITAL<span>RANCHI</span></div>
-      <nav class="nav-links">
-        <a href="#">Home</a>
-        <a href="#" class="active">About</a>
-        <a href="#">Services</a>
-        <a href="#">Contact</a>
-      </nav>
-      <a href="#" class="btn-outline">Get Started</a>
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Digital<span>Ranchi</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="why-us.html">Why Us</a></li>
+        <li><a href="process.html">Process</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+      </ul>
+      <a href="#consultation" class="btn nav-cta">Free Consultation</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== PAGE HERO ========== -->
+  <header class="page-hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="breadcrumb fade-up">
+          <a href="index.html">Home</a><span>/</span>About
+        </div>
+        <h1 class="fade-up">We Build <em>Digital Empires</em> for Ambitious Brands.</h1>
+        <p class="fade-up">DigitalRanchi is a premium digital strategy agency helping businesses worldwide grow with data-driven marketing, cinematic web experiences, and relentless focus on results.</p>
+        <div class="hero-actions fade-up">
+          <a href="#consultation" class="btn">Get a Free Consultation</a>
+          <a href="services.html" class="btn btn-outline">Our Services</a>
+        </div>
+      </div>
+
+      <div class="hero-visual fade-in">
+        <div class="glow-orb"></div>
+        <div class="hero-card-stack">
+          <div class="card card-1">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80"
+                 alt="Digital strategy team collaborating in a modern office" loading="lazy">
+          </div>
+          <div class="card card-2">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80"
+                 alt="Analytics dashboard showing growth metrics" loading="lazy">
+          </div>
+          <div class="card card-3">
+            <div class="num">10+</div>
+            <div class="lbl">Years of Expertise</div>
+          </div>
+        </div>
+      </div>
     </div>
   </header>
 
-  <!-- About Hero -->
-  <section class="about-hero">
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <div class="eyebrow">About DIGITALRANCHI</div>
-        <h1>Your Partner in Digital Business Growth.</h1>
-        <p>We combine creativity, strategy, technology and data-driven marketing to help brands reach the right audience and achieve meaningful growth.</p>
-        <a href="#" class="btn-primary">Let's Talk</a>
-      </div>
-      <div class="hero-image">
-        <!-- related image: digital marketing team / growth -->
-        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80" alt="Digital marketing team collaborating">
-      </div>
-    </div>
-  </section>
-
-  <!-- Core about description (straight from the website content) -->
-  <section class="about-intro">
+  <!-- ========== STATS BAR ========== -->
+  <section class="stats-bar" aria-label="Key statistics">
     <div class="container">
-      <div class="section-header">
-        <div class="tag">Who we are</div>
-        <h2>Your Partner in Digital Business Growth.</h2>
-        <p>DIGITALRANCHI is a digital marketing and technology-focused growth company dedicated to helping businesses build a powerful online presence. We combine creativity, strategy, technology and data-driven marketing to help brands reach the right audience and achieve meaningful growth.</p>
-      </div>
-
-      <div class="two-col">
-        <div class="col">
-          <ul class="feature-list">
-            <li><i class="fas fa-check-circle"></i> Strategic marketing approach built around your business goals.</li>
-            <li><i class="fas fa-check-circle"></i> Modern digital solutions using current tools and technology.</li>
-            <li><i class="fas fa-check-circle"></i> Data-driven decisions backed by analytics and testing.</li>
-            <li><i class="fas fa-check-circle"></i> Customer-focused execution with clear, honest communication.</li>
-            <li><i class="fas fa-check-circle"></i> Worldwide business growth vision, adapted to local markets.</li>
-          </ul>
+      <div class="stats-grid">
+        <div class="stat-item fade-up">
+          <div class="stat-num">250+</div>
+          <div class="stat-label">Projects Delivered</div>
         </div>
-        <div class="col image-card">
-          <!-- related image: strategy meeting -->
-          <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=800&q=80" alt="Team discussing digital strategy">
+        <div class="stat-item fade-up">
+          <div class="stat-num">98%</div>
+          <div class="stat-label">Client Retention</div>
         </div>
-      </div>
-
-      <!-- How we work with you -->
-      <div style="margin-top: 60px;">
-        <h3 style="text-align: center; font-size: 1.8rem; margin-bottom: 30px;">How we work with you</h3>
-        <div class="approach-grid">
-          <div class="approach-item">
-            <i class="fas fa-chart-line"></i>
-            <h4>Strategy</h4>
-            <p>Built around your goals and audience</p>
-          </div>
-          <div class="approach-item">
-            <i class="fas fa-laptop-code"></i>
-            <h4>Technology</h4>
-            <p>Modern tools, clean and fast websites</p>
-          </div>
-          <div class="approach-item">
-            <i class="fas fa-database"></i>
-            <h4>Data</h4>
-            <p>Analytics and testing guide every decision</p>
-          </div>
-          <div class="approach-item">
-            <i class="fas fa-tasks"></i>
-            <h4>Execution</h4>
-            <p>Practical work, delivered with transparency</p>
-          </div>
+        <div class="stat-item fade-up">
+          <div class="stat-num">30+</div>
+          <div class="stat-label">Countries Served</div>
+        </div>
+        <div class="stat-item fade-up">
+          <div class="stat-num">4.9★</div>
+          <div class="stat-label">Average Rating</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Why choose us -->
-  <section style="background: #ffffff; padding: 70px 0;">
+  <!-- ========== STORY SECTION ========== -->
+  <section class="section" id="story">
     <div class="container">
-      <div class="section-header">
-        <div class="tag">Why Choose Us</div>
-        <h2>Why Businesses Choose DIGITALRANCHI.</h2>
-        <p>We focus on clear thinking, honest communication and work that is measured against real business outcomes.</p>
+      <div class="story-grid">
+        <div class="story-image fade-left">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=80"
+               alt="DigitalRanchi team working together on a strategy" loading="lazy">
+          <div class="story-badge">
+            <div class="b-num">2014</div>
+            <div class="b-txt">Founded</div>
+          </div>
+        </div>
+        <div class="story-content fade-right">
+          <h2 class="section-title">Our Story</h2>
+          <p>Founded in 2014, <strong>DigitalRanchi</strong> began with a simple belief: every business — no matter its size or location — deserves world-class digital strategy.</p>
+          <p>What started as a small SEO consultancy has grown into a full-service agency serving clients across <strong>30+ countries</strong>. We've helped startups launch, scale-ups dominate, and enterprises reinvent their digital presence.</p>
+          <p>Today, we combine <strong>cinematic web experiences</strong>, AI-era search optimization (SEO, GEO, AEO), and performance marketing to deliver measurable growth. We don't just build websites — we build digital empires.</p>
+          <a href="why-us.html" class="btn btn-outline" style="margin-top: 0.5rem;">Why Choose Us</a>
+        </div>
       </div>
+    </div>
+  </section>
+
+  <!-- ========== MISSION / VALUES ========== -->
+  <section class="section" style="background: var(--black-soft);" id="values">
+    <div class="container">
+      <h2 class="section-title fade-up">What Drives Us</h2>
+      <p class="section-sub fade-up">Our core values shape every strategy, every campaign, and every client relationship.</p>
+      <div class="values-grid">
+        <div class="value-card fade-up">
+          <div class="value-icon">🎯</div>
+          <h3>Results Over Vanity</h3>
+          <p>We measure success by leads, revenue, and growth — not impressions or likes.</p>
+        </div>
+        <div class="value-card fade-up">
+          <div class="value-icon">🔬</div>
+          <h3>Data-Driven Decisions</h3>
+          <p>Every strategy is backed by analytics, testing, and continuous optimization.</p>
+        </div>
+        <div class="value-card fade-up">
+          <div class="value-icon">🤝</div>
+          <h3>True Partnership</h3>
+          <p>We act as an extension of your team — transparent, responsive, and invested.</p>
+        </div>
+        <div class="value-card fade-up">
+          <div class="value-icon">⚡</div>
+          <h3>Innovation First</h3>
+          <p>From GEO to 3D web experiences, we stay ahead of every digital curve.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY CHOOSE US ========== -->
+  <section class="section why-section" id="why">
+    <div class="container">
       <div class="why-grid">
-        <div class="why-card"><i class="fas fa-bullseye"></i><h4>Result-Oriented Strategies</h4><p>Every campaign is built around clear business outcomes — visibility, enquiries and conversions — not vanity metrics.</p></div>
-        <div class="why-card"><i class="fas fa-microchip"></i><h4>Modern Marketing Technology</h4><p>We use current tools, automation and AI-assisted workflows to work faster and smarter for your business.</p></div>
-        <div class="why-card"><i class="fas fa-chart-pie"></i><h4>Data-Driven Decisions</h4><p>Analytics, testing and measurable performance guide what we build, change and scale.</p></div>
-        <div class="why-card"><i class="fas fa-cogs"></i><h4>Customized Business Solutions</h4><p>Strategies are shaped around your goals, market and budget — never copied from a template.</p></div>
-        <div class="why-card"><i class="fas fa-comments"></i><h4>Transparent Communication</h4><p>Clear reporting, honest timelines and full visibility into what we are doing and why.</p></div>
-        <div class="why-card"><i class="fas fa-seedling"></i><h4>Growth-Focused Approach</h4><p>We prioritise sustainable, long-term improvement over short-term tricks that do not hold up.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Process section -->
-  <section style="padding: 70px 0;">
-    <div class="container">
-      <div class="section-header">
-        <div class="tag">Our Process</div>
-        <h2>A Clear Path to Digital Growth</h2>
-        <p>A simple, structured process that keeps every project focused on results and keeps you informed at every stage.</p>
-      </div>
-      <div class="process-steps">
-        <div class="step"><div class="number">01</div><h4>Discover</h4><p>Understand the business, goals and target audience.</p></div>
-        <div class="step"><div class="number">02</div><h4>Strategize</h4><p>Build a customized digital marketing strategy.</p></div>
-        <div class="step"><div class="number">03</div><h4>Execute</h4><p>Implement marketing campaigns and digital solutions.</p></div>
-        <div class="step"><div class="number">04</div><h4>Optimize</h4><p>Monitor performance and improve strategies.</p></div>
-        <div class="step"><div class="number">05</div><h4>Grow</h4><p>Focus on sustainable business growth and continuous improvement.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Search Visibility section (3 cards) -->
-  <section style="padding: 20px 0 70px;">
-    <div class="container">
-      <div class="section-header">
-        <div class="tag">Search Visibility</div>
-        <h2>Get Found Everywhere Your Customers Search.</h2>
-        <p>Search behaviour has changed. People now search in traditional engines, ask AI-powered platforms questions and receive direct answers from voice and answer engines. A modern strategy needs to be present in all three.</p>
-      </div>
-      <div class="search-grid">
-        <div class="search-card">
-          <i class="fas fa-search"></i>
-          <h4>Search Engine Optimization</h4>
-          <p>Help your website become more discoverable in traditional search engines through technical foundations, quality content and relevant authority.</p>
-          <ul>
-            <li><i class="fas fa-circle"></i> Keyword-based queries</li>
-            <li><i class="fas fa-circle"></i> Ranked links on results pages</li>
-            <li><i class="fas fa-circle"></i> Click-through to your website</li>
-          </ul>
+        <div class="why-content fade-left">
+          <h2 class="section-title">Why Businesses Choose DigitalRanchi</h2>
+          <p class="section-sub" style="margin-bottom: 2rem;">We combine technical mastery with creative ambition — and we deliver on time, every time.</p>
+          <div class="why-list">
+            <div class="why-item">
+              <div class="why-num">01</div>
+              <div>
+                <h3>Full-Spectrum Expertise</h3>
+                <p>SEO, GEO, AEO, paid ads, web dev, branding — all under one roof, fully integrated.</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-num">02</div>
+              <div>
+                <h3>Global Reach, Local Insight</h3>
+                <p>Serving clients worldwide with strategies tuned to regional markets and languages.</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-num">03</div>
+              <div>
+                <h3>Cinematic Digital Experiences</h3>
+                <p>Websites and campaigns designed to captivate, convert, and stand out.</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-num">04</div>
+              <div>
+                <h3>Transparent Reporting</h3>
+                <p>Real-time dashboards and honest metrics — you always know where your investment goes.</p>
+              </div>
+            </div>
+          </div>
         </div>
-        <div class="search-card">
-          <i class="fas fa-robot"></i>
-          <h4>Generative Engine Optimization</h4>
-          <p>Structure valuable and authoritative content to improve its chances of being understood and referenced in AI-generated search experiences.</p>
-          <ul>
-            <li><i class="fas fa-circle"></i> Conversational prompts</li>
-            <li><i class="fas fa-circle"></i> Summarised, combined responses</li>
-            <li><i class="fas fa-circle"></i> Sources referenced and cited</li>
-          </ul>
-        </div>
-        <div class="search-card">
-          <i class="fas fa-microphone-alt"></i>
-          <h4>Answer Engine Optimization</h4>
-          <p>Create clear, question-focused content that helps answer engines understand and surface relevant answers for users.</p>
-          <ul>
-            <li><i class="fas fa-circle"></i> Question-focused content</li>
-            <li><i class="fas fa-circle"></i> Concise, direct answers</li>
-            <li><i class="fas fa-circle"></i> Featured and voice results</li>
-          </ul>
+        <div class="why-image fade-right">
+          <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1000&q=80"
+               alt="Team reviewing analytics and strategy on screens" loading="lazy">
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Industries -->
-  <section style="background: #f8fafd; padding: 70px 0;">
+  <!-- ========== TEAM ========== -->
+  <section class="section" id="team">
     <div class="container">
-      <div class="section-header">
-        <div class="tag">Industries We Help</div>
-        <h2>Digital Growth for Every Business Category</h2>
-        <p>We work with businesses of different sizes and sectors, adapting strategy and messaging to each industry's audience and buying behaviour.</p>
-      </div>
-      <div class="industry-chips">
-        <span class="chip">Real Estate</span>
-        <span class="chip">Healthcare</span>
-        <span class="chip">Education</span>
-        <span class="chip">Restaurants & Hospitality</span>
-        <span class="chip">Fashion & Beauty</span>
-        <span class="chip">E-commerce</span>
-        <span class="chip">Startups</span>
-        <span class="chip">Professional Services</span>
-        <span class="chip">Local Businesses</span>
-        <span class="chip">Other Industries</span>
+      <h2 class="section-title fade-up">Meet the Experts</h2>
+      <p class="section-sub fade-up">A multidisciplinary team of strategists, designers, developers, and marketers — all obsessed with your growth.</p>
+      <div class="team-grid">
+        <div class="team-card fade-up">
+          <div class="team-img">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80"
+                 alt="Arjun Mehta, Founder and CEO" loading="lazy">
+          </div>
+          <div class="team-info">
+            <h3>Arjun Mehta</h3>
+            <div class="role">Founder &amp; CEO</div>
+          </div>
+        </div>
+        <div class="team-card fade-up">
+          <div class="team-img">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80"
+                 alt="Priya Sharma, Head of SEO and GEO" loading="lazy">
+          </div>
+          <div class="team-info">
+            <h3>Priya Sharma</h3>
+            <div class="role">Head of SEO &amp; GEO</div>
+          </div>
+        </div>
+        <div class="team-card fade-up">
+          <div class="team-img">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80"
+                 alt="Rohan Kapoor, Performance Marketing Lead" loading="lazy">
+          </div>
+          <div class="team-info">
+            <h3>Rohan Kapoor</h3>
+            <div class="role">Performance Marketing Lead</div>
+          </div>
+        </div>
+        <div class="team-card fade-up">
+          <div class="team-img">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=80"
+                 alt="Ananya Verma, Creative Director" loading="lazy">
+          </div>
+          <div class="team-info">
+            <h3>Ananya Verma</h3>
+            <div class="role">Creative Director</div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Results & Business Growth -->
-  <section style="padding: 70px 0;">
+  <!-- ========== CTA ========== -->
+  <section class="cta-section" id="consultation">
     <div class="container">
-      <div class="section-header">
-        <div class="tag">Results & Business Growth</div>
-        <h2>Let's Turn Your Digital Presence Into Business Opportunities.</h2>
-        <p>Good digital marketing is measured by what it does for your business. Here is what we focus on improving for our clients.</p>
-      </div>
-      <div class="results-grid">
-        <div class="result-card"><h4>Increased Online Visibility</h4><p>Appear in more of the places your customers look when they need what you offer.</p></div>
-        <div class="result-card"><h4>Better Audience Reach</h4><p>Reach the right people in the right locations with targeting based on real intent.</p></div>
-        <div class="result-card"><h4>Qualified Business Enquiries</h4><p>Focus on leads that are genuinely interested rather than simple traffic numbers.</p></div>
-        <div class="result-card"><h4>Stronger Brand Awareness</h4><p>Build a consistent, professional identity that people recognise and trust.</p></div>
-        <div class="result-card"><h4>Improved Customer Engagement</h4><p>Create content and experiences that keep your audience interested and involved.</p></div>
-        <div class="result-card"><h4>Better Marketing Performance</h4><p>Measure what works, reduce wasted spend and improve campaigns over time.</p></div>
-      </div>
-      <p style="text-align: center; margin-top: 40px; color: #5b6b7b; font-style: italic;">We publish performance figures only when they are verified and provided by the client.</p>
+      <h2 class="fade-up">Let's Build Your Digital Empire</h2>
+      <p class="fade-up">Get a free 30-minute consultation. We'll audit your current presence and outline a clear growth roadmap — no obligations.</p>
+      <a href="mailto:hello@digitalranchi.com?subject=Free%20Consultation%20Request" class="btn fade-up">Get a Free Consultation</a>
     </div>
   </section>
 
-  <!-- Testimonial placeholder (exactly like the website) -->
-  <div class="container">
-    <div class="testimonial-placeholder">
-      <i class="fas fa-quote-right"></i>
-      <p>Client testimonials coming soon</p>
-      <div class="small">DIGITALRANCHI Client Feedback</div>
-    </div>
-  </div>
-
-  <!-- FAQ short (some key questions) -->
-  <section style="padding: 20px 0 70px;">
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
     <div class="container">
-      <div class="section-header">
-        <div class="tag">FAQ</div>
-        <h2>Answers to Common Questions</h2>
-        <p>Clear answers about our services, process and how digital marketing works for growing businesses.</p>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo" style="font-size: 1.8rem;">Digital<span>Ranchi</span></div>
+          <p>Premium digital strategy for ambitious businesses worldwide. We combine data, creativity, and technology to drive growth.</p>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">SEO</a></li>
+            <li><a href="services.html">GEO &amp; AEO</a></li>
+            <li><a href="services.html">Google &amp; Meta Ads</a></li>
+            <li><a href="services.html">Web Development</a></li>
+            <li><a href="services.html">Branding</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About</a></li>
+            <li><a href="why-us.html">Why Us</a></li>
+            <li><a href="process.html">Process</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:hello@digitalranchi.com">hello@digitalranchi.com</a></li>
+            <li><a href="#consultation">Free Consultation</a></li>
+          </ul>
+        </div>
       </div>
-      <div class="faq-grid">
-        <div class="faq-item"><h4>What is DIGITALRANCHI?</h4><p>DIGITALRANCHI is a digital marketing and technology-focused growth agency. We help businesses, startups, entrepreneurs and established brands build a strong online presence through SEO, GEO, AEO, paid advertising, social media marketing, content and website development.</p></div>
-        <div class="faq-item"><h4>How does digital marketing help my business?</h4><p>Digital marketing helps your business appear in front of people who are already searching for your products or services. It improves visibility, attracts qualified traffic, generates enquiries and builds brand trust — all of which support sustainable growth.</p></div>
-        <div class="faq-item"><h4>What is the difference between SEO, GEO, and AEO?</h4><p>SEO focuses on improving rankings and visibility in traditional search engines. GEO focuses on making content easier for AI-powered search and generative answer platforms to understand and reference. AEO focuses on clear, question-based content that answer engines can surface as direct answers.</p></div>
-        <div class="faq-item"><h4>Do you work with small businesses?</h4><p>Absolutely. We work with local businesses, small teams and new ventures, and we build strategies that fit your goals and budget rather than forcing an expensive one-size-fits-all package.</p></div>
+      <div class="footer-bottom">
+        <span>© 2025 DigitalRanchi. All rights reserved.</span>
+        <span>Worldwide · <a href="#">Privacy Policy</a></span>
       </div>
-    </div>
-  </section>
-
-  <!-- CTA banner -->
-  <div class="container">
-    <div class="cta-banner">
-      <h2>Ready to Grow Your Business Digitally?</h2>
-      <p>Let's build a powerful digital strategy that helps your business reach more people, attract better opportunities and grow with confidence.</p>
-      <a href="#" class="btn-primary">Get in Touch</a>
-    </div>
-  </div>
-
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container">
-      <p>© 2025 DIGITALRANCHI. All rights reserved.</p>
-      <p style="margin-top: 10px; font-size: 0.8rem;">Digital Marketing & Business Growth Agency</p>
     </div>
   </footer>
 
+  <!-- ========== SCRIPTS ========== -->
+  <script>
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    // Hamburger menu
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      navLinks.classList.toggle('open');
+    });
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('active');
+        navLinks.classList.remove('open');
+      });
+    });
+
+    // Intersection Observer for animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+    document.querySelectorAll('.fade-up, .fade-in, .fade-left, .fade-right').forEach(el => observer.observe(el));
+
+    // Ensure hero elements are visible immediately
+    window.addEventListener('load', () => {
+      document.querySelectorAll('.page-hero .fade-up, .page-hero .fade-in').forEach(el => el.classList.add('visible'));
+    });
+  </script>
 </body>
 </html>
